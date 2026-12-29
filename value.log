@@ -1,0 +1,12 @@
+Tower, cyclic normal form, Hermitian identities and distinguished entries verified.
+Both relabeling identities verified on the 225 entries.
+Distinct matrix entries: 40   Common denominator: 3413250
+Cubic equations checked: 50625   Coordinates checked per equation: 48
+All exact checks passed.
+Characteristic polynomials checked: 38
+Integrality and the strict norm bound verified.
+p = 724913941   f = [530017954, 231173048, 415688089, 346753592, 3414900, 647866671]
+p = 724620661   f = [508008241, 613028736, 319404195, 532378930, 722825677, 203009296]
+p = 724481701   f = [310489061, 559544708, 227385740, 455167449, 58835880, 562194696]
+p = 724341901   f = [367494970, 105431088, 263310753, 316173801, 678926523, 441860999]
+All 24 reductions agree with the stated exact value.

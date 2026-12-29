@@ -1,0 +1,5 @@
+rows SHA256 bc4a609fdeae01cb0cf21624877d5e0e8738c9cd3067cc38cb866c69e3c89259
+All 8 units tested at 225 entries each. Marked Y,V,Z,U recovered.
+GSY (E1), (E2), (E3) all passed. Scale for A = 3413250
+All 50625 GSY (C) equations pass in 48 integer coordinates. CacheInfo(hits=750953, misses=8422, maxsize=None, currsize=8422)
+All 38 characteristic polynomials integral, unit constant and strict root bound 256.

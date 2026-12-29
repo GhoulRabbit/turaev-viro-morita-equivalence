@@ -1,0 +1,6 @@
+A4 multiplicity-two channel: 27 by 27 projector, factor 3/144, and all pairs correct. Adjoint substitution fails as expected.
+F2^1 {'forms': 2, 'self_0': 2, 'twist_pairs': 8, 'surgery_comparisons': 256, 'same_charge': 4, 'self_1': 1, 'self_3': 1}
+F2^2 {'forms': 16, 'self_0': 28, 'twist_pairs': 256, 'surgery_comparisons': 8192, 'same_charge': 112, 'self_2': 12, 'self_3': 12, 'self_1': 12}
+F2^3 {'forms': 224, 'self_0': 560, 'twist_pairs': 14336, 'surgery_comparisons': 458752, 'same_charge': 4480, 'self_2': 336, 'self_1': 448, 'self_3': 448}
+Aggregated exact checks: {'forms': 242, 'self_0': 590, 'twist_pairs': 14600, 'surgery_comparisons': 467200, 'same_charge': 4596, 'self_1': 461, 'self_3': 461, 'self_2': 348}
+Passed.

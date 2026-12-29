@@ -1,0 +1,7 @@
+x,b,d = 15043 18723 54120 channel X_1 44853 sum alpha 12075 knot 45158 TV 22547
+x,b,d = 15043 21255 916 channel X_2 6915 sum alpha 43931 knot 34764 TV 5431
+x,b,d = 18723 15043 916 channel X_3 37642 sum alpha 31483 knot 35163 TV 43217
+x,b,d = 18723 21255 54120 channel X_7 735 sum alpha 27980 knot 53256 TV 43475
+x,b,d = 21255 15043 54120 channel X_10 29158 sum alpha 7314 knot 52367 TV 5208
+x,b,d = 21255 18723 916 channel X_14 29528 sum alpha 16878 knot 6744 TV 45021
+All six residues are distinct in each normalization.

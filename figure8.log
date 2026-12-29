@@ -1,0 +1,13 @@
+Prime = 55021   Cubic roots = [15043, 18723, 21255]
+sum_alpha   t_X0   f   f/D   f/d^2
+12075 44853 45158 22547 44261
+27980 735 53256 43475 11396
+7314 29158 52367 5208 10309
+31483 37642 35163 43217 23595
+16878 29528 6744 45021 31381
+43931 6915 34764 5431 23623
+All three columns separate the six reductions.
+The inverse, dimension and auxiliary trace checks passed.
+The sampled braid identities passed for all 16 total blocks in every row.
+TV normalized by TV(S^3)=1/D: [22547, 43475, 5208, 43217, 45021, 5431]
+TV normalized by TV(S^3)=1:   [45158, 53256, 52367, 35163, 6744, 34764]
