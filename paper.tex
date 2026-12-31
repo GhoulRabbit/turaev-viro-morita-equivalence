@@ -49,31 +49,42 @@
 Morita equivalence and noncyclotomic\\Turaev--Viro invariants\par}
 \vspace{6pt}{\large Zirun Nie\par}
 {\small Qiuzhen College, Tsinghua University\par}
-\vspace{3pt}Version 1.0, 29 December 2026
+\vspace{3pt}Version 2.0, 31 December 2026
 \end{center}
 
 \noindent\textbf{Abstract.}
-Two spherical fusion categories over \(\CC\) are Morita equivalent
-if and only if they have the same Turaev--Viro invariants on closed
-oriented three-manifolds. Equivalently, their unmarked oriented
-topological quantum field theories are isomorphic. For inequivalent
-Morita classes, in every sufficiently large genus the normalized
-mapping class characters differ on a hyperbolic bundle of arbitrarily
-large volume with first Betti number one. Another complete family
-consists of hyperbolic boundaries of smooth rational homology
-four-balls. For arbitrary complex modular categories, we recover
-the ribbon category from uncolored surgery up to a sign in the
-braiding between odd objects of a \(\mathbb Z/2\)-grading. The projective
-mapping class representations on unmarked surfaces in any unbounded
-set of genera recover exactly the same information, for arbitrary
-central charges. A Witt class calculation resolves this ambiguity for centers. We also
-answer the numerical cyclotomicity questions of Ng and of Fuchs,
-Galindo, Jaklitsch and Schweigert negatively for unitary input.
-For three order-fifteen Haagerup--Izumi categories the single
+Two complex spherical fusion categories are Morita equivalent
+if and only if their Turaev--Viro invariants agree on closed
+oriented three-manifolds, or equivalently their unmarked
+oriented topological quantum field theories are isomorphic.
+Hyperbolic boundaries of smooth rational homology four-balls
+suffice, as do hyperbolic bundles with first Betti number
+one in every sufficiently large genus. For arbitrary complex
+modular categories, uncolored surgery and projective actions on
+unmarked surfaces in unbounded genera each recover the ribbon
+category up to a sign in the braiding between odd objects.
+
+On integral homology spheres we classify normalized invariants
+when the largest weakly integral subcategories of the centers
+are solvable. One hyperbolic manifold cutting the standard
+four-sphere into contractible pieces separates any finite list
+of odd-order Haagerup--Izumi categories in distinct Morita
+classes. For all finite groups, homomorphism counts on integral
+homology spheres classify the perfect cores modulo their centers
+up to categorical Morita equivalence. For nonabelian simple
+targets we extend Kuperberg and Samperton's parsimonious
+\(\#\mathrm P\)-completeness theorem for quotient kernels to
+hyperbolic integral homology spheres. Under polynomial-time
+Turing reductions we prove completeness for all nontrivial
+finite perfect targets, and for homomorphism counts for all
+finite nonsolvable targets, even with the contractible pieces
+condition.
+
+We answer the numerical cyclotomicity questions of Ng and of
+Fuchs, Galindo, Jaklitsch and Schweigert negatively for unitary
+input. For three order-fifteen Haagerup--Izumi categories the
 value on \(-2/3435\) surgery on the figure-eight knot generates
 the splitting field of \(X^3-4X-1\), with Galois group \(S_3\).
-A single value on a hyperbolic boundary of a smooth contractible
-four-manifold also generates this field.
 
 \section{Morita equivalence and partition functions}
 
@@ -315,6 +326,230 @@ up to a common relabeling. Second, a Kirby meridian on three strands
 removes a contracted pair of trivalent vertices. The resulting links
 recover a closed gauge orbit. Third, a four-dimensional pointed
 category measures the effect of the remaining sign on the Witt group.
+
+\subsection{Integral homology spheres and contractible fillings}\label{sub:integral}
+
+We now impose integral homology conditions. We use the normalization
+\[
+ z_{\C}(M)=Z_{\C}(M)/Z_{\C}(S^3).
+\]
+For example, \(z_{\Z(\Vect_G)}(M)\) counts homomorphisms
+\(\pi_1(M)\to G\). It is identically one on integral homology
+spheres for every finite solvable group. In contrast, for every
+finite nonsolvable group it exceeds one on some boundary of a
+smooth contractible four-manifold
+(Theorem~\ref{thm:groups}).
+
+For a pseudo-unitary modular category \(\C\) use the ribbon
+structure with positive dimensions \(d_i\). Let \(\mathcal I\)
+and \(\mathcal W\) be the full fusion subcategories on the simples
+with \(d_i\in\mathbb Z\) and \(d_i^2\in\mathbb Z\), respectively.
+They are the largest integral and weakly integral fusion
+subcategories. For \(\mathcal H=\mathcal I,\mathcal W\), take
+\(\B=\mathcal H'\), the centralizer for double braiding.
+Inside the symmetric center \(\B\cap\mathcal H\) of \(\B\),
+let \(\mathcal T\) consist of the objects with trivial twist.
+It is Tannakian. Put
+\[
+ \mathcal R_{\mathcal H}(\C)=\B_{\mathcal T},
+\]
+where the subscript means de-equivariantization by \(\mathcal T\),
+or equivalently passage to modules over its regular function algebra.
+The resulting category has symmetric center \(\Vect\) or
+\(\mathrm{sVec}\), the category of super vector spaces.
+Its ribbon structure has positive dimensions.
+Write \(\xi_{\C}\) for the multiplicative central charge.
+
+\begin{theorem}\label{thm:integral}
+Let \(\C,\E\) be pseudo-unitary modular categories. Fix \(V_0>0\).
+In each of the following tests one can restrict to hyperbolic
+three-manifolds of volume greater than \(V_0\).
+\begin{enumerate}
+\item Equality of \(z_{\C},z_{\E}\) on integral homology
+three-spheres implies ribbon equivalence of the two
+\(\mathcal R_{\mathcal I}\).
+\item Equality on boundaries of smooth compact contractible
+four-manifolds implies ribbon equivalence of the two
+\(\mathcal R_{\mathcal W}\).
+\item Suppose the two subcategories \(\mathcal W\) are solvable
+in the sense of \cite{ENO2}. Then equivalence of the two
+\(\mathcal R_{\mathcal W}\) is also sufficient in (2).
+Equality on integral homology spheres is equivalent to this
+same equivalence together with
+\(\xi_{\C}^{8}=\xi_{\E}^{8}\).
+\end{enumerate}
+For any finite list with pairwise inequivalent
+\(\mathcal R_{\mathcal W}\), one hyperbolic boundary in (2)
+separates the entire list. In all the contractible-boundary
+tests, one may also require that the manifold embed smoothly
+in the standard \(S^4\) with both complementary closures
+contractible.
+\end{theorem}
+
+For positive Drinfeld centers the charge is one. Thus under
+the solvability hypothesis the two classes of test manifolds
+give exactly the same equivalence relation on normalized
+Turaev--Viro invariants. Corollary~\ref{cor:moves} gives an
+equivalent description by reversible changes of category. For
+integral homology spheres it uses only products with pointed
+modular categories and passage to local modules for Tannakian
+subcategories of prime dimension. For contractible boundaries
+one also allows products with Ising categories.
+
+If the tensor unit is the only
+integral-dimensional simple in each center, then
+\(\mathcal W=\Vect\) and the tests recover the whole Morita
+class. Corollary~\ref{cor:signed} also gives recovery
+without positivity, using the prescribed categorical dimensions.
+To see the assertion about \(\mathcal W\), note that
+\(X\otimes X^*\) has only integral-dimensional
+constituents for simple \(X\in\mathcal W\), as seen in the proof
+of Proposition~\ref{prop:recover}. Thus it reduces to the unit,
+making \(X\) itself invertible and hence integral.
+
+For centers we obtain both separation of categories and a
+single generator for the field of all closed-manifold values.
+
+\begin{theorem}\label{thm:single}
+Let \(\A\) be a complex spherical fusion category. Suppose every
+nonunit simple of its center has categorical dimension whose
+square is not an integer. Then the number field of all closed
+oriented Turaev--Viro values of \(\A\) is generated by one
+value on a hyperbolic boundary of a smooth compact contractible
+four-manifold, with arbitrarily large boundary volume. One
+may also require the embedding in \(S^4\) just described.
+For any finite list
+of such categories in pairwise distinct Morita classes, a single
+such manifold separates the classes, even with normalization at
+\(S^3\). These conclusions apply to all spherical odd-order
+Haagerup--Izumi categories.
+\end{theorem}
+
+For comparison, for every \(r\ge1\) there is a unitary pointed
+fusion category for which the least number of manifold values
+generating the field is \(r\), even allowing arbitrary connected
+closed oriented three-manifolds
+(Proposition~\ref{prop:manyfields}).
+
+The construction starts with a framed link \(L\). Adding a
+zero-framed meridian to every component makes the linking
+matrix unimodular, but an ordinary Kirby meridian selects just
+the unit on the corresponding component of \(L\). To change
+the selected colors we tie torus knots into the meridians.
+The torus knot records a Galois conjugate of the dimension. Connecting each knot to its reverse mirror
+makes the meridians slice and replaces the dimension ratio by
+its square. A polynomial in these ratios produces the entire
+Kirby color of the desired centralizer on \(L\). The remaining
+transparent fermion requires a second operation, a twist of a
+whole bundle of ribbons, to distinguish its channel from the unit.
+Sections~\ref{sec:knots}--\ref{sec:primitive} give the proofs.
+
+\subsection{Homomorphisms to finite groups}\label{sub:finintro}
+
+For untwisted finite gauge theories we can classify the
+restrictions for \emph{all} finite groups, even though
+\(\mathcal R_{\mathcal W}\) and \(\xi\) are trivial for every
+such theory.
+
+For a finite group \(G\) write \(P_G\) for the last term of its
+derived series, so \(P_G\) is perfect. Put
+\[
+ G_0=P_G/Z(P_G),\qquad
+ h_G(Y)=|\Hom(\pi_1(Y),G)|.
+\]
+Thus \(G_0\) is perfect and centerless. We use \(\Vect_G\) for the
+category of \(G\)-graded vector spaces with trivial associator.
+
+\begin{theorem}\label{thm:groups}
+For finite groups \(G,H\) and any \(V_0>0\), the following
+conditions are equivalent.
+\begin{enumerate}
+\item \(h_G=h_H\) on oriented integral homology three-spheres.
+\item \(h_G=h_H\) on closed oriented hyperbolic three-manifolds
+of volume greater than \(V_0\) cutting the standard \(S^4\) smoothly
+into two compact contractible four-manifolds.
+\item \(\Vect_{G_0}\) and \(\Vect_{H_0}\) are categorically
+Morita equivalent.
+\end{enumerate}
+For any finite list of groups, one manifold as in (2) separates
+all pairs for which (3) fails.
+\end{theorem}
+
+In particular the counts on either family are identically one
+precisely for solvable groups. Passing to \(G_0\) is essential.
+For example the perfect groups \(\mathrm{SL}_2(\mathbb F_5)\)
+and \(A_5\) give the same counts on every integral homology
+sphere although their orders differ. Comparing any nonsolvable
+group with the trivial group shows why the solvability
+hypothesis in Theorem~\ref{thm:integral}(3) matters. Both
+centers have \(\mathcal R_{\mathcal W}=\Vect\) and charge
+one, yet the counts differ on a contractible boundary.
+
+Kuperberg and Samperton \cite{KZ,KS} study the complexity of
+counting homomorphisms to a fixed nonabelian simple group,
+both for integral homology spheres and for knots with meridian
+constraints. Sawin and Wood \cite{SW} characterize the finite
+quotients that can occur together, with prescribed exclusions,
+for closed oriented three-manifold groups. Here we compare two
+targets by the full counts on a restricted class of sources.
+The difficulty is already visible in a perfect group with an
+abelian normal subgroup. If a meridian maps into this subgroup,
+every representation of a knot group in \(S^3\) with that meridian
+image is cyclic. In Section~\ref{sec:finite} we allow a knot
+in a homology sphere, keeping a slice disk in a contractible
+filling. A cabling operation then removes one prime at a time
+from the order of the meridian image.
+
+\subsection{The complexity of the homology sphere counts}
+
+For a finite group \(G\), let \(Q_G(Y)\) count normal subgroups
+of \(\pi_1(Y)\) with quotient isomorphic to \(G\). Kuperberg
+and Samperton \cite[Theorem 1.1, p.~3624]{KZ} proved that for
+each fixed nonabelian finite simple group this count is
+\(\#\mathrm P\)-complete by parsimonious reductions on
+triangulated integral homology spheres. Their reduction
+also excludes all nontrivial proper subgroup quotients.
+In \cite[\S\S5.2--5.3, pp.~3666--3667]{KZ} they discuss
+hyperbolic inputs and conjecture an extension of their theorem
+to perfect targets.
+
+\begin{theorem}\label{thm:complexity}
+Fix \(V_0>0\). The input is promised to be a triangulated
+hyperbolic integral homology three-sphere of volume greater
+than \(V_0\).
+\begin{enumerate}
+\item For each fixed finite nonabelian simple \(G\), the count
+\(Q_G\) is \(\#\mathrm P\)-complete by parsimonious reductions
+with the same exclusion of nontrivial proper subgroup quotients.
+\item For each fixed finite nonsolvable \(G\), the count \(h_G\)
+is \(\#\mathrm P\)-complete under polynomial-time Turing
+reductions. For solvable \(G\) it is constant one.
+\item The quotient count \(Q_G\) is \(\#\mathrm P\)-complete
+under polynomial-time Turing reductions for each fixed
+nontrivial finite perfect group \(G\). It vanishes for
+nonperfect groups.
+\end{enumerate}
+Parts (2) and (3) hold even under the additional promise that
+the input cuts the standard \(S^4\) smoothly into two compact
+contractible four-manifolds.
+\end{theorem}
+
+The change of reduction for perfect groups is necessary in
+general. For \(G=S\times S\) with \(S\) nonabelian simple,
+\(Q_G=\binom{Q_S}{2}\) and the count never takes the value
+two. This rules out the literal parsimonious extension.
+Galindo's evaluation theorem \cite{Gal} supplies hard
+unrestricted surgery diagrams. Ennes and Maria
+\cite[Theorem 1.1]{EM} give a polynomial hyperbolic
+replacement preserving a fixed quantum invariant. Samperton
+and Wei{\ss} \cite[Theorem 3.3.1]{SWH} explain the preservation of finite
+group counts and cohomology with certain finite coefficients
+in this construction. Here we need to keep integral homology
+and the smooth fillings as well. To obtain
+polynomial complexity we apply the separation argument to
+all direct powers of one group and interpolate on color
+multiplicities. The hyperbolic restriction uses a polynomial
+construction with ribbon arcs and a fixed filling slope.
 
 \section{The surgery sums determined by hyperbolic fillings}
 
@@ -2668,6 +2903,1633 @@ homology is \(\mathbb Z\oplus(\mathbb Z/e)^{b-2}\), hence
 \(\mathbb Z\) for genera divisible by \(e\).
 \end{proof}
 
+\section{Torus knots and two restrictions of the Kirby color}\label{sec:knots}
+
+For any ribbon fusion category \(\B\), write \(\Delta_{\B}=\Dim(\B)\)
+and let \(K_{\B}\) be the link evaluation with its own Kirby color.
+Put
+\[
+ \kappa_{\B}(L)=\Delta_{\B}^{-m}K_{\B}(L)
+\]
+for a link with \(m\) components. For modular \(\C\) we have
+\(\Delta_{\C}=D^2\) in the notation of \eqref{eq:surgery}.
+A simple label always means an isomorphism class. Unless
+positivity is specified, \(d_i\) denotes the given ribbon dimension.
+
+\subsection{Galois conjugates on a meridian}
+
+We use the diagonal elements of the genus-one congruence quotient.
+Plavnik, Schopieray, Yu and Zhang
+\cite[Theorem 4.1.6]{PSYZ} study the relation between
+Galois-stable subcategories and integral centralizers. Here we need a knot operation
+that acts on each individual label.
+
+\begin{lemma}\label{lem:torus}
+Fix finitely many complex modular categories. There is a common
+positive integer \(N\) divisible by their twist orders, with all
+their simple dimensions in \(\mathbb Q(\zeta_N)\), and a family of
+zero-framed knots \(J_\sigma\) indexed by the automorphisms
+\(\sigma\) of this field, such that in every category
+\begin{equation}\label{eq:torus}
+ F_{\C}(J_\sigma;i)=\sigma(d_i)
+   =F_{\C}(-J_\sigma;i).
+\end{equation}
+Here \(-J\) denotes the reverse mirror of \(J\).
+\end{lemma}
+\begin{proof}
+Take a common multiple \(N\) of the levels of linear
+normalizations of the modular representations.
+Dong, Lin and Ng \cite[Theorem II, (4.2)--(4.4) and Remark 4.5]{DLN}
+give the divisibility and field assertions and identify the
+matrix of \(\operatorname{diag}(a,a^{-1})\) modulo the level with
+\(G_\sigma\), where \(\sigma(\zeta_N)=\zeta_N^a\). In their convention
+\[
+ (G_\sigma)_{jk}=\epsilon_\sigma(j)\delta_{\widehat\sigma(j),k},
+ \qquad
+ \sigma\!\left(\frac{S_{ij}}{S_{0j}}\right)
+   =\frac{S_{i,\widehat\sigma(j)}}{S_{0,\widehat\sigma(j)}} .
+\]
+The ratio is independent of the normalization of \(S\).
+
+Use the meridian and longitude of the standard solid torus as
+the coordinate curves, so that the upper unipotent generator
+preserves the meridian. In the basis of colored cores, inserting
+a meridional curve of color \(i\) in the boundary collar acts by
+the diagonal matrix \(A_i\) with entries \(S_{ij}/S_{0j}\).
+Indeed each core is simple and the Hopf link gives the scalar
+after closure. Transport of the collar by \(g\in\mathrm{SL}_2(\mathbb Z)\)
+replaces \(A_i\) by \(\rho(g)A_i\rho(g)^{-1}\).
+This follows by composing the two mapping cylinders with the
+curve insertion. Any projective scalar cancels in conjugation.
+
+Choose \(g\) with first column \((a,N)^{\mathsf t}\), where \(a\)
+is a representative prime to \(N\). Modulo \(N\) it is the product
+of \(\operatorname{diag}(a,a^{-1})\) and an upper unipotent matrix.
+The latter acts diagonally. The transported operator is therefore
+diagonal with vacuum eigenvalue
+\(S_{i,\widehat\sigma(0)}/S_{0,\widehat\sigma(0)}=\sigma(d_i)\).
+Gluing in the complementary solid torus gives exactly this scalar
+relative to the empty diagram. The curve is the torus knot of
+slope \((a,N)\), with torus framing \(aN\) up to sign, hence
+with the same evaluation as at framing zero. Replacing \(a\)
+by \(-a\) gives the mirror up to orientation. The automorphism
+is then followed by complex conjugation, which fixes the real
+dimension and all its conjugates. Reversing orientation replaces
+\(i\) by \(i^*\), of the same dimension.
+\end{proof}
+
+Define \(q_{\sigma i}=\sigma(d_i)/d_i\). On a strand of simple
+color \(i\), tying in \(J_\sigma\) multiplies the evaluation by
+\(q_{\sigma i}\), since closure of the corresponding endomorphism
+multiplies its scalar by \(d_i\). Tying in
+\(J_\sigma\#(-J_\sigma)\) multiplies it by \(q_{\sigma i}^2\).
+All the latter numbers and all their field conjugates are
+strictly positive real numbers.
+
+For \(s=1,2\), choose a rational polynomial \(P_s\) in the variables
+indexed by \(\sigma\) which on the joint spectral points
+\((q_{\sigma i}^s)_\sigma\) equals the indicator of the all-ones
+point, simultaneously for the finite list. In each coordinate
+multiply the minimal polynomials over \(\mathbb Q\) of the
+values other than one, dividing each polynomial by its value at
+one. The product over coordinates works. Since the dimensions
+are algebraic integers, these tests select respectively
+\begin{equation}\label{eq:arith}
+ d_i\in\mathbb Z,\qquad d_i^2\in\mathbb Z .
+\end{equation}
+This argument does not require positive dimensions.
+
+\subsection{The four-dimensional filling}
+
+On each of the \(m\) components of an integral surgery diagram
+\(L\), place a small zero-framed meridian. Choose disjoint balls
+for these operations, each meeting \(L\) in one standard arc.
+Tie arbitrary knots into the meridians away from those arcs,
+retaining framing zero. Denote the surgery manifold by \(Y\).
+
+\begin{lemma}\label{lem:fill}
+The manifold \(Y\) is an integral homology sphere. If all the
+inserted knots are smoothly slice, \(Y\) bounds a smooth compact
+contractible four-manifold.
+\end{lemma}
+\begin{proof}
+If \(A\) is the linking matrix of \(L\), the enlarged matrix is
+\[
+ \begin{pmatrix} A&I_m\\ I_m&0\end{pmatrix}.
+\]
+It is unimodular and has signature zero. The knotted meridians
+alone form a split union. In the slice case take disjoint slice
+disks in the four-ball, one for each meridian. The complement
+\(X\) of open normal neighborhoods of the disks has boundary
+the zero surgery on the meridians since a slice disk gives the
+zero framing. By excision, or by restoring the normal disk
+bundles, the only nonzero reduced integral homology of \(X\)
+is \(H_1(X)=\mathbb Z^m\), generated by the meridians of the
+disks. Van Kampen applied to the same restoration shows that
+these loops normally generate \(\pi_1(X)\).
+
+Now attach two-handles along \(L\) with the original framings.
+Each attaching circle represents, up to conjugation, one
+of the disk meridians. Indeed outside the disjoint balls the
+closing path can be moved to the boundary of its own ball,
+since the complement of the balls in \(S^3\) is simply connected.
+Inside, the arc with this closure is a small meridian of the
+knotted circle, since the knot was tied away from the clasp.
+This argument concerns the homotopy class of one attaching
+circle at a time before any two-handle is added. It proves the
+normal generation assertion needed for the filling. The relative
+boundary map on the new handles is the identity onto \(H_1(X)\)
+after orientations are chosen. The resulting filling is simply
+connected and acyclic, hence contractible.
+\end{proof}
+
+For the operation with \(s=2\) each monomial uses connected sums
+of knots with their reverse mirrors. These are ribbon, by the
+usual disk obtained by taking a knotted arc times an interval
+in \(B^3\times[0,1]\). Its boundary consists of the arc and
+its mirror with opposite orientations joined at the ends.
+Smooth sliceness suffices for Lemma~\ref{lem:fill}. We use
+the product description of the disk to control the
+diffeomorphism type of the double.
+
+\begin{lemma}\label{lem:standard}
+When the meridians are tied with connected sums of knots
+and their reverse mirrors as above, the filling \(X_1\) of
+Lemma~\ref{lem:fill} can be chosen with
+\(X_1\times[0,1]\cong B^5\) after smoothing corners.
+The hyperbolic replacement in Lemma~\ref{lem:hyper}
+can preserve this property. In particular the resulting
+three-manifold embeds smoothly in the standard \(S^4\)
+with contractible complementary closures.
+\end{lemma}
+\begin{proof}
+Write the knot tied into the \(j\)-th meridian as
+\(Q_j\#(-Q_j)\), reordering the summands. Take disjoint
+proper arcs \(\alpha_j\) in a three-ball, knotted separately
+as \(Q_j\), and take the disks
+\(\alpha_j\times[0,1]\) in \(B^3\times[0,1]\).
+If \(U\) is the exterior of the arcs, the disk exterior is
+\(U\times[0,1]\). On taking one more interval product, we
+attach five-dimensional two-handles to \(U\times D^2\).
+Their attaching circles are freely homotopic to the meridians
+of the arcs by the proof of Lemma~\ref{lem:fill}.
+
+These homotopies may be taken in
+\(\partial(U\times D^2)\). Indeed this boundary is the union
+of \(U\times S^1\) and \(\partial U\times D^2\) along
+\(\partial U\times S^1\). Since \(\partial U\) is connected,
+van Kampen shows that inclusion into \(U\times D^2\)
+induces an isomorphism on fundamental groups. In dimension
+four, a homotopy of a link of circles can be perturbed
+relative to its ends to an isotopy by general position:
+a coincidence at equal time has three parameters and
+codimension four. See also the argument in
+\cite[Lemma 3.4]{GNS}. We thus put the attaching circles
+at the standard meridians in \(\partial U\times\{0\}\).
+
+There are two homotopy classes of oriented normal framings
+on each of these circles. The meridians form a basis of
+\(H_1(U;\mathbb Z)\), so a smooth map \(h:U\to S^1\) can
+have arbitrary prescribed degrees there. The diffeomorphism
+\((x,z)\mapsto(x,h(x)z)\) fixes the circles and alters their
+framings by those degrees modulo two, since
+\(\pi_1(\mathrm{SO}(2))\to\pi_1(\mathrm{SO}(3))\) is
+reduction modulo two. Take the framings that restore the
+removed arc neighborhoods times \(D^2\). Each such piece
+is \(D^2\times[0,1]\times D^2\), attached along
+\(S^1\times[0,1]\times D^2\). The result is
+\(B^3\times D^2\), as required.
+
+For the second assertion let \(M=\partial X_1\).
+Cap the bottom unlink of the concordance used in
+Lemma~\ref{lem:hyper} by standard disks in a lower collar.
+The top link \(J\) then bounds disjoint smooth disks in a
+collar added to \(X_1\). Delete their open normal neighborhoods
+and attach two-handles on small meridians of \(J\) with
+framing \(-n\), where \(n\) is a sufficiently large
+\emph{even} common multiple of the required twist orders.
+The boundary is zero surgery on \(J\) with the added
+meridians, hence \(1/n\) surgery on \(J\) as in
+Lemma~\ref{lem:hyper}. Here the disk framings are the
+preferred ones, since \(X_1\) is contractible. With zero
+framings on the small meridians one would simply restore
+the disk neighborhoods and recover \(X_1\). This is the
+local disk-exterior construction in \cite[\S6]{Gompf}.
+Compare Larson's even-denominator embedding for slice links in
+\(S^3\) \cite[Theorem 5.6]{Larson}. After taking the product
+with an interval the two sets of
+framings agree up to homotopy, by the same map between
+fundamental groups of rotation groups. Thus the new filling
+times an interval is again a five-ball. Its boundary is the
+double of the filling, giving the asserted embedding.
+\end{proof}
+
+\subsection{The centralizer evaluation}
+
+\begin{proposition}\label{prop:recover}
+For any finite list of positive modular categories and every
+integrally framed link \(L\), the numbers
+\(\kappa_{\mathcal I'}(L)\) are the same rational linear
+combination of the numbers \(z_{\C}(Y)\) on integral homology
+spheres, simultaneously in the list. For
+\(\kappa_{\mathcal W'}(L)\) one may take the \(Y\) to bound
+smooth compact contractible four-manifolds. In both statements
+one may require hyperbolicity and volume greater than \(V_0\).
+For arbitrary modular categories with the unit the only simple
+satisfying the corresponding test in \eqref{eq:arith}, the same
+conclusion holds with \(\kappa_{\C}(L)\).
+\end{proposition}
+\begin{proof}
+For positive dimensions, \(|\sigma(d_i)|\le d_i\) by the
+spectral radius bound on the fusion matrix. If the squares
+of \(d_i,d_j\) are integral, then
+\[
+ d_i d_j=|\sigma(d_i d_j)|
+   \le\sum_k N_{ij}^k |\sigma(d_k)|
+   \le\sum_k N_{ij}^k d_k=d_i d_j .
+\]
+Thus every constituent has integral squared dimension. When
+both dimensions are integral the constituent dimensions are
+fixed by every \(\sigma\), by equality with positive sign.
+The same conclusion holds for \(j=i^*\) if just \(d_i^2\)
+is integral. This proves fusion closure, and also shows
+that \(\mathcal W=\Vect\) when \(\mathcal I=\Vect\).
+Maximality for weak integrality follows from
+\cite[Proposition 2.18]{DGNO}.
+
+Expand one copy of \(P_s\) on each meridian, independently.
+Use the knot insertions for its monomials. After summation
+the meridian has color \(\Omega_{\mathcal H}\), for
+\(\mathcal H=\mathcal I\) or \(\mathcal W\). Its scalar on
+a strand \(i\) is
+\[
+ \sum_{j\in\Irr(\mathcal H)}d_j\,\widetilde S_{ij}/d_i
+   =\Delta_{\mathcal H}\,\mathbf 1_{\{i\in\mathcal H'\}}.
+\]
+Indeed the character \(j\mapsto\widetilde S_{ij}/d_i\) sends the
+regular element of \(\mathcal H\) to zero unless it restricts to
+the dimension character, by the eigenvector equation for that
+element. Equality \(\widetilde S_{ij}=d_i d_j\) is equivalent
+to trivial double braiding. Balancing computes the trace as a
+positive weighted sum of phases with total weight \(d_i d_j\)
+by \cite[Proposition 6.7(ii)]{DGNO},
+so equality forces every phase to be one.
+
+By \eqref{eq:surgery} and Lemma~\ref{lem:fill}, the resulting
+linear combination of normalized manifold values is
+\[
+ \Delta_{\C}^{-m}\Delta_{\mathcal H}^{m}K_{\mathcal H'}(L)
+   =\kappa_{\mathcal H'}(L),
+\]
+using \cite[Theorem 3.14]{DGNO}. In the last assertion of the
+proposition the only meridian color left is the unit. The
+result follows directly without the positivity argument.
+Lemma~\ref{lem:hyper} gives the simultaneous hyperbolic
+replacement and preserves the filling conditions.
+\end{proof}
+
+\section{Reconstruction with a transparent fermion}\label{sec:recover}
+
+Let \(\B\) be a braided fusion category with positive ribbon
+dimensions. Denote its symmetric center by \(\mathcal S\).
+By super-Tannakian duality, the twist-one part
+\(\mathcal T\) of \(\mathcal S\) is Tannakian and has index
+one or two in \(\mathcal S\). Indeed in the description by
+representations of a finite group with a central involution,
+the positive twist acts by the involution
+\cite[\S\S2.12 and 4.2]{DGNO}. We use this construction below
+with \(\B=\mathcal H'\). In that case
+\(\mathcal S=\mathcal H\cap\mathcal H'\) by double
+centralization \cite[Corollary 3.11]{DGNO}.
+
+\begin{lemma}\label{lem:reduce}
+For \(\mathcal T=\operatorname{Rep}(G)\) as above,
+\(\mathcal R=\B_{\mathcal T}\) has symmetric center
+\(\Vect\) or \(\mathrm{sVec}\), of dimension
+\(\eps=\Delta_{\mathcal S}/|G|\). Moreover,
+\begin{equation}\label{eq:condense}
+ \kappa_{\B}(L)=\kappa_{\mathcal R}(L)
+\end{equation}
+for every framed link. If \(\B=\mathcal W'\), the weakly integral
+subcategory of \(\mathcal R\) is precisely its symmetric center.
+\end{lemma}
+\begin{proof}
+The free-module functor \(F:\B\to\mathcal R\) is dominant and
+braided. The twist descends, since the regular function algebra
+is transparent and has trivial twist. The dimensions in the
+quotient are positive, and
+\(\Delta_{\B}=|G|\Delta_{\mathcal R}\).
+Under the equivalence \(\B\simeq\mathcal R^G\), the center
+\(\mathcal S\) corresponds to the equivariantization of the
+symmetric center of \(\mathcal R\)
+\cite[Propositions 4.26 and 4.30(iii)]{DGNO}.
+This proves the dimension assertion. A center of dimension two
+here is \(\mathrm{sVec}\), since its nontrivial simple has
+twist \(-1\) by descent from the nontrivial sign of the
+involution. Equivalently, a Tannakian center in the quotient
+would give a Tannakian \(\mathcal S\).
+
+For each simple \(X\) of \(\mathcal R\) with stabilizer \(G_X\),
+the simples of \(\B\) over its orbit are indexed by irreducible
+projective representations \(V\) of \(G_X\) with one fixed
+factor set. Their images consist of \(\dim V\) copies of each
+distinct translate of \(X\), so their dimensions are
+\([G:G_X]\dim(V)d_X\), by the description in
+\cite[proof of Proposition 4.26]{DGNO}. Summing \((\dim V)^2\)
+gives \(|G_X|\). Thus \(F(\Omega_{\B})=|G|\Omega_{\mathcal R}\),
+proving \eqref{eq:condense}. The same computation applies to any
+central Tannakian subcategory.
+
+If \(d_X^2\) is integral, a simple above it also has integral
+squared dimension. In \(\B=\mathcal W'\) such a simple belongs
+to \(\mathcal W\cap\mathcal W'=\mathcal S\). Its entire image
+is therefore transparent. The converse follows from the
+description of the center.
+\end{proof}
+
+\begin{proposition}\label{prop:super}
+For a positive ribbon fusion category \(\mathcal R\) with
+symmetric center \(\Vect\) or \(\mathrm{sVec}\), the numbers
+\(\kappa_{\mathcal R}(L)\) for all framed links determine
+\(\mathcal R\) up to ribbon equivalence.
+\end{proposition}
+\begin{proof}
+Put \(\Delta=\Delta_{\mathcal R}\). Let \(M(Y)\) be a
+zero-framed Kirby meridian around a bundle carrying \(Y\).
+On a simple channel it acts by \(\Delta\) for a transparent
+simple and by zero otherwise, by the character argument of
+Proposition~\ref{prop:recover}. The Hopf-link ratios are
+characters also in the degenerate case, by nesting two
+meridians around the same simple strand. If there is a
+nontrivial transparent simple \(f\), it has \(\theta_f=-1\).
+Consequently in both cases the unit projector is
+\begin{equation}\label{eq:ferproj}
+ P_{\one}(Y)=\frac{\id_Y+\theta_Y}{2\Delta}\,M(Y).
+\end{equation}
+For \(H_{a,b}\) the Hopf link of framings \(a,b\), this gives
+\[
+ \frac{\kappa_{\mathcal R}(H_{0,0})+
+       \kappa_{\mathcal R}(H_{1,0})}{2}
+     =\frac{1}{\Delta}.
+\]
+In fact the sum in the numerator before normalization inserts
+\(2\Delta P_{\one}\) on the first component. Hence both \(\Delta\)
+and all the unnormalized \(K_{\mathcal R}(L)\) are known.
+
+In the band operation of Lemma~\ref{lem:moments}, replace the
+normalized meridian by \eqref{eq:ferproj}. A twist of the whole
+bundle is drawn by a full rotation of its ribbons, including the
+individual framing turns. Both terms are ordinary link operations
+with the same prescribed labels on the band. The cap and cup
+calculation is unchanged, so all joint moments in
+\eqref{eq:moments} are known. We may include as coordinates any
+finite linear combinations of normalized link values with
+additional Kirby components. To see this, give each additional
+component its own new name in that moment, independent of every
+other occurrence. Its weight \(d_j^2\) cancels the normalization
+\(1/d_j\) and supplies its Kirby coefficient \(d_j\). Use fresh
+names in each factor of every product.
+
+In particular, on two names take the trace of \eqref{eq:ferproj}
+on \(i\otimes j^*\), dividing by \(d_i d_j\). This is realized
+by closing two parallel ribbons, reversing the orientation of
+the second. The coordinate obtained is
+\[
+ t(i,j)=\frac{\delta_{ij}}{d_i d_j}.
+\]
+The largest size of an invertible array of these entries is
+the number of simples, and its diagonal gives the positive
+dimensions. Interpolation of the finite positive measures in
+Proposition~\ref{prop:matching}, now with \(t\) in place of
+the normalized Hopf array, matches all the labels and all their
+colored link values simultaneously.
+
+The trace of \eqref{eq:ferproj} on \(i\), on \(i\otimes j\),
+and on \(i\otimes j\otimes k^*\) gives the unit test, duality,
+and \(N_{ij}^{k}\), respectively. The last trace distinguishes
+\(k\) from \(f\otimes k\) even when both occur. The twists come
+from the framed unknots. In Lemma~\ref{lem:contractions} use
+\eqref{eq:ferproj} whenever a unit projector is needed to pair
+two vertices. Thus all the same invariant polynomials agree.
+Lemma~\ref{lem:closed} holds for braided fusion categories,
+so the orbit argument of Section~\ref{sec:orbit} gives the
+required ribbon equivalence.
+\end{proof}
+
+Parts (1) and (2) of Theorem~\ref{thm:integral} follow by
+combining Proposition~\ref{prop:recover},
+Lemma~\ref{lem:reduce} and Proposition~\ref{prop:super}.
+
+\section{The exact criterion under solvability}\label{sec:solv}
+
+An even link here means an integrally framed link with all
+framings even. Let \(A\) be its linking matrix and put
+\(\sigma=\sgn A\). Every oriented integral homology sphere admits
+an even surgery presentation by Kaplan's theorem
+\cite{Kaplan}, also recalled in \cite[\S2]{AGL}. In such a
+presentation \(A\) is unimodular, its size \(m\) is even, and
+\(\sigma\) is a multiple of eight. The surgery trace is spin.
+If the sphere bounds a smooth contractible four-manifold, gluing
+this filling with reversed orientation gives a smooth closed
+spin four-manifold, since the boundary spin structure is unique.
+Thus \(16\mid\sigma\) by Rokhlin's theorem.
+
+\subsection{Removing a solvable Tannakian subcategory}
+
+\begin{lemma}\label{lem:average}
+Let \(L\) be an even link with unimodular linking matrix. If
+\(g\) is an invertible simple of a positive modular category
+\(\C\) and \(\theta_g=1\) or \(-1\), then
+\[
+ K_{\C}(L)=K_{\langle g\rangle'}(L).
+\]
+For a Tannakian subcategory \(\mathcal U=\operatorname{Rep}(G)\)
+with \(G\) solvable, set \(\mathcal M=(\mathcal U')_{\mathcal U}\).
+Then \(\mathcal M\) is modular and
+\begin{equation}\label{eq:gaug}
+ \xi_{\C}=\xi_{\mathcal M},\qquad
+ \frac{K_{\C}(L)}{\Delta_{\C}^{m/2}}
+  =\frac{K_{\mathcal M}(L)}{\Delta_{\mathcal M}^{m/2}} .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Let \(b_i\) be the double braiding of \(g\) with \(i\), a
+scalar since \(gi\) is simple. Replacing the \(k\)-th color
+\(i_k\) by \(gi_k\) preserves its dimension. In the ribbon
+evaluation this amounts to adding a parallel \(g\) with
+the same framing. Moving it off all the other strands by
+crossing changes gives the factor
+\[
+ \theta_g^{A_{kk}}\prod_{j=1}^m b_{i_j}^{A_{kj}} .
+\]
+Indeed a crossing change contributes the double braiding
+or its inverse. The self-linking with \(i_k\) is \(A_{kk}\);
+the remaining \(g\)-knot contributes \(\theta_g^{A_{kk}}\),
+since a zero-framed knot colored by an invertible has value
+one. This last fact also follows by changing self-crossings:
+the change of writhe by two is compensated by
+\(b_g=\theta_g^2\). This scalar is one for the present \(g\).
+Consequently every \(b_{i_j}\) stays unchanged in the orbit
+of the replacements by powers of \(g\). Summing over the orbit
+gives zero unless \(\prod_j b_{i_j}^{A_{kj}}=1\) for all \(k\).
+This follows by reindexing even when the action has stabilizers.
+Since \(A^{-1}\) is integral, all the \(b_{i_j}\) must be one.
+
+For cyclic \(G\) of prime order take \(g\) generating
+\(\operatorname{Rep}(G)\). The first assertion and
+\eqref{eq:condense} give
+\(K_{\C}=|G|^m K_{\mathcal M}\). Also
+\(\Delta_{\C}=|G|^2\Delta_{\mathcal M}\). Modularity and
+central charge invariance follow from
+\cite[Proposition 4.56 and Corollary 6.18]{DGNO}.
+For general solvable \(G\), take a normal subgroup \(H\)
+with \(G/H\) cyclic of prime order. First remove
+\(\operatorname{Rep}(G/H)\). The image of \(\mathcal U\)
+is \(\operatorname{Rep}(H)\), and centralizing this image
+then removing it gives \(\mathcal M\). Indeed in the
+centralizer of \(\operatorname{Rep}(G/H)\) the correspondence
+of subcategories respects centralizers, and successive
+de-equivariantizations compose
+\cite[Proposition 4.30(iii) and Lemma 4.32]{DGNO}.
+This proves \eqref{eq:gaug} by induction.
+\end{proof}
+
+\subsection{The contribution of the weakly integral subcategory}
+
+\begin{proposition}\label{prop:solv}
+Suppose \(\mathcal W\) is solvable, let
+\(\mathcal R=\mathcal R_{\mathcal W}(\C)\), and let \(\eps\)
+be the dimension of the symmetric center of \(\mathcal R\).
+For every even surgery diagram \(L\) of an integral homology
+sphere \(Y\),
+\begin{equation}\label{eq:mainR}
+ z_{\C}(Y)=\xi_{\C}^{-\sigma}
+    \frac{K_{\mathcal R}(L)}{(\eps\Delta_{\mathcal R})^{m/2}} .
+\end{equation}
+\end{proposition}
+\begin{proof}
+Take \(\B=\mathcal W'\) and \(\mathcal T\) as in
+Section~\ref{sub:integral}. Extend \(\mathcal T\) to a
+maximal Tannakian subcategory
+\(\mathcal U=\operatorname{Rep}(G)\) of \(\mathcal W\).
+The group \(G\) is solvable by \cite[Proposition 4.5]{ENO2}.
+Apply Lemma~\ref{lem:average} and work in the modular
+category \(\mathcal M=(\mathcal U')_{\mathcal U}\).
+There we have two subcategories
+\[
+ (\B\vee\mathcal U)_{\mathcal U}\simeq\mathcal R,\qquad
+ \Pp=(\mathcal W\cap\mathcal U')_{\mathcal U}.
+\]
+For the equivalence use \(\B\cap\mathcal U=\mathcal T\)
+and \cite[Corollary 4.36]{DGNO}. The two subcategories
+centralize each other. Moreover the dimension formulas of
+\cite[Theorem 3.14 and Proposition 4.26]{DGNO} give
+\[
+ \Delta_{\mathcal R}=\frac{\Delta_{\C}}
+             {\Delta_{\mathcal W}\Delta_{\mathcal T}},
+ \qquad
+ \Delta_{\Pp}=\frac{\Delta_{\mathcal W}\Delta_{\mathcal T}}{|G|^2},
+ \qquad
+ \Delta_{\mathcal R}\Delta_{\Pp}=\Delta_{\mathcal M}.
+\]
+For the middle equality take the centralizer of \(\mathcal U\)
+inside \(\mathcal W\) and use
+\(\mathcal W\cap\mathcal W'\cap\mathcal U=\mathcal T\).
+Thus the two subcategories are mutual centralizers,
+with common symmetric center of dimension \(\eps\).
+
+For \(\eps=1\) they split \(\mathcal M\) as a Deligne product.
+For \(\eps=2\) denote the common fermion by \(f\).
+Then \(\mathcal R\vee\Pp=\langle f\rangle'\) by double
+centralization, and
+\(K_{\mathcal M}(L)=K_{\mathcal R\vee\Pp}(L)\)
+by Lemma~\ref{lem:average}. In both cases the tensor product
+functor \(\mathcal R\boxtimes\Pp\to\mathcal R\vee\Pp\) is
+braided, dominant and preserves the positive ribbon structures.
+It carries the Kirby color to \(\eps\) times the target
+Kirby color. To verify the scalar, the image of the regular
+element is a positive common dimension eigenvector for the
+images of all objects. The image of the sum of all simples
+has full support by dominance, so its multiplication matrix
+is strictly positive by rigidity. Perron uniqueness makes
+the two regular elements proportional. Evaluating dimensions
+gives the ratio \(\Delta_{\mathcal M}/\Delta_{\mathcal R\vee\Pp}
+=\eps\). Consequently
+\begin{equation}\label{eq:splitK}
+ K_{\mathcal M}(L)=\eps^{-m}K_{\mathcal R}(L)K_{\Pp}(L).
+\end{equation}
+
+By construction \(\Pp\) is the core of \(\mathcal W\) in the
+sense of \cite[\S5]{DGNO}. Solvability implies weak group
+theoreticity, so Natale's theorem \cite[Theorem 1.1]{Natale}
+makes \(\Pp\) a product of a pointed category and possibly
+one Ising category. We claim
+\[
+ K_{\Pp}(L)=(\eps\Delta_{\Pp})^{m/2}.
+\]
+An Ising factor contributes \(2^m\). Indeed the centralizer
+of its fermion is \(\mathrm{sVec}\), so Lemma~\ref{lem:average}
+reduces the evaluation to a sum of \(2^m\) ones on an even
+link. If the pointed factor has center \(\mathrm{sVec}\),
+it splits off that factor. In the finite abelian group of
+labels, the radical is generated by \(f\) and \(q(f)=-1\)
+for the twist form \(q\). If \(f=2x\), then
+\(q(f)=q(x)^4=b(f,x)=1\) for the polar form \(b\), a
+contradiction. Thus there is a character to
+\(\mathbb Z/2\) detecting \(f\), and its kernel is a
+nondegenerate orthogonal complement.
+
+For a nondegenerate pointed factor on a metric group
+\((P,q)\), the evaluation is
+\[
+ \sum_{\mathbf x\in P^m}
+   \prod_j q(x_j)^{A_{jj}}\prod_{j<k} b(x_j,x_k)^{A_{jk}} .
+\]
+This follows by the same crossing change calculation as in
+Lemma~\ref{lem:average}. A unimodular integral change of
+variables preserves the sum and transforms the matrix by
+congruence. Adjoin a \(+1\) and a \(-1\) line to \(A\).
+The resulting odd indefinite unimodular form is diagonalizable
+over \(\mathbb Z\) by the classification of integral unimodular
+forms \cite[Chapter V]{Serre}. The two added lines multiply
+the sum by \(|P|\). The normalized positive Gauss sum is an
+eighth root of unity. Indeed reduction by an isotropic
+subgroup leaves the normalized Gauss sum unchanged
+\cite[Proposition 6.1]{DGNO}. For anisotropic primary groups
+use the lists in \cite[Propositions A.6 and A.13]{DGNO}.
+The odd primary sums are products of ordinary quadratic
+Gauss sums after normalization. At two the factors are
+\((1\pm i)/\sqrt 2\) and
+\((1-1+\zeta+\zeta)/2=\zeta\) with \(\zeta^8=1\)
+\cite[Lemma A.11]{DGNO}. Since \(8\mid\sigma\),
+the original sum is \(|P|^{m/2}\). Together with the
+\(\mathrm{sVec}\) and Ising computations this proves the
+claim. Substitution into \eqref{eq:splitK}, \eqref{eq:gaug}
+and \eqref{eq:surgery} gives \eqref{eq:mainR}.
+\end{proof}
+
+\subsection{The eighth power of the central charge}
+
+Suppose the categories in Theorem~\ref{thm:integral}(3) have
+equivalent \(\mathcal R_{\mathcal W}\). First,
+\[
+ \xi_{\C}^{16}=\xi_{\E}^{16}.
+\]
+Indeed the standard \(K3\) surface admits a handle decomposition
+with one zero-handle, twenty-two two-handles and one four-handle,
+as described in the proof of \cite[Claim 4.18]{AGL}.
+The two-handles alone give an even surgery on \(S^3\) with
+boundary \(S^3\) and signature \(-16\). In \eqref{eq:mainR}
+the left side is one. The last factor on the right is common
+to the two categories and nonzero. Thus the sixteenth powers
+agree. By Rokhlin's theorem this suffices for agreement on
+all smooth contractible boundaries. Equality of the eighth
+powers suffices for agreement on all integral homology spheres.
+
+To prove necessity of the latter condition, start with the
+eight-component plumbing link of the positive \(E_8\) form.
+Its matrix is even unimodular of signature eight. We need a
+presentation of that same signature for which
+\(K_{\mathcal R}(L)\ne0\). Realize \(\mathcal R\) inside
+\(\mathcal M\) as above. Apply the polynomial \(P_2\) directly to each of
+the eight components, with no new meridians. In each monomial
+tie in the prescribed numbers of the ribbon knots
+\(J_\sigma\#(-J_\sigma)\) formed from Lemma~\ref{lem:torus}.
+The calculation on simple colors takes place in \(\mathcal M\)
+and holds for its ribbon subcategory \(\mathcal R\).
+The surviving simples are exactly those of the symmetric
+center by Lemma~\ref{lem:reduce}. Their total contribution
+is \(\eps^8\) since all framings are even. Thus at least one
+term of this linear combination is nonzero and the matrix
+has not changed. Comparing \eqref{eq:mainR} on that manifold
+forces equality of the eighth powers. Lemma~\ref{lem:hyper}
+allows the prescribed hyperbolic restriction throughout.
+This proves Theorem~\ref{thm:integral}(3).
+
+\subsection{An equivalent description by changes of category}
+
+There is an intrinsic description of the two equivalence relations
+in Theorem~\ref{thm:integral}(3). On positive modular categories
+consider the following reversible operations, up to ribbon
+equivalence.
+\begin{enumerate}
+\item Take the Deligne product with a pointed modular category.
+\item Replace \(\C\) by \((\mathcal U')_{\mathcal U}\) for a
+Tannakian subcategory \(\mathcal U\) of prime dimension.
+\item Take the Deligne product with an Ising modular category.
+\end{enumerate}
+The inverse in (2) allows any gauging realizing the given
+category as the indicated quotient.
+
+\begin{corollary}\label{cor:moves}
+For two positive modular categories whose maximal weakly
+integral subcategories are solvable, equality of normalized
+values on integral homology spheres is equivalent to connection
+by finitely many operations (1) and (2) and their inverses.
+For smooth contractible boundaries the corresponding list is
+(1)--(3) and their inverses.
+\end{corollary}
+\begin{proof}
+Operations (1) and (2) preserve normalized values on integral
+homology spheres by the pointed computation in
+Proposition~\ref{prop:solv} and Lemma~\ref{lem:average}.
+The Ising calculation there gives the additional factor
+\(\xi_{\mathrm{Ising}}^{-\sigma}\), where the charge is a primitive
+sixteenth root by \cite[Remark B.22(ii)]{DGNO}.
+This factor is one on smooth contractible boundaries.
+
+Conversely, use the common category \(\mathcal R\) determined
+by Theorem~\ref{thm:integral}. In the proof of
+Proposition~\ref{prop:solv}, passing from each category to
+\(\mathcal M\) is accomplished by (2). When \(\eps=1\),
+\(\mathcal M=\mathcal R\boxtimes\Pp\) with \(\Pp\) a product
+of pointed modular and Ising factors. When \(\eps=2\), the
+proof there gives \(\Pp=\mathrm{sVec}\boxtimes\mathcal Q\)
+with \(\mathcal Q\) a product of the same types of modular
+factors. Split off \(\mathcal Q\). Its centralizer in
+\(\mathcal M\) contains \(\mathcal R\) and has dimension
+\(2\Delta_{\mathcal R}\), hence is a minimal modular
+extension of \(\mathcal R\).
+
+Identify the two copies of \(\mathcal R\) by the ribbon
+equivalence already obtained. By the extension theorem of
+Lan, Kong and Wen
+\cite[Lemma 4.11 and Theorems 4.25 and 5.4]{LKW},
+the two such extensions differ by the action of a minimal
+modular extension of \(\mathrm{sVec}\). For the algebraic
+form of the theorem see \cite[Remark 3.1]{JF} and
+\cite[Theorem 3.3(b)]{Sch}. Braided equivalences preserve
+the unique positive ribbon structures. Explicitly, take the product
+with a pointed modular or an Ising category of dimension
+four and pass to local modules over
+\(\one\oplus(f\boxtimes f')\), where \(f,f'\) are the two
+distinguished fermions. This is (2) for their diagonal
+boson. We have now related the original pair using all
+three operations.
+
+Write \(\sim\) for equivalence using just (1) and (2).
+This relation is preserved by tensoring both sides with
+the same modular category. The product of any two Ising
+categories is equivalent under \(\sim\) to \(\Vect\).
+This is the core calculation of
+\cite[Lemmas B.23 and B.24]{DGNO}. Indeed, pass to the
+quotient for their diagonal boson.
+Its centralizer before taking the quotient has four
+invertibles and one object of dimension two. The quotient
+has dimension four and is integral, by the orbit dimension
+formula in the proof of Lemma~\ref{lem:reduce}. Indeed,
+the dimension of each simple in the quotient is rational and
+an algebraic integer. Since the unit accounts for one of the
+four dimensions, all simples have dimension one. It follows that all Ising factors give the same
+class of order at most two under \(\sim\). If the original
+pair agrees on integral homology spheres, their eighth
+powers of the central charge agree. Each of (1) and (2)
+preserves this power, while (3) changes its sign.
+Consequently the Ising factors cancel in pairs under
+\(\sim\), as required.
+\end{proof}
+
+\section{One manifold and fields of values}\label{sec:primitive}
+
+Write \(\mathscr B\) for the oriented three-manifolds admitting
+a smooth compact filling whose product with an interval is
+a standard five-ball, as in Lemma~\ref{lem:standard}.
+We will only need hyperbolic members of \(\mathscr B\) of
+volume greater than \(V_0\).
+
+\subsection{Simultaneous separation}
+
+\begin{lemma}\label{lem:one}
+Fix finitely many modular categories, with no positivity
+assumption. Choose one common level and family of knots
+\(J_\sigma\) for this whole list by Lemma~\ref{lem:torus}.
+Mark any collection of pairs. Suppose for each
+marked pair a surgery as in Lemma~\ref{lem:fill}, with each
+meridian tied with connected sums of
+\(J_\sigma\#(-J_\sigma)\), gives different normalized
+values. There is one hyperbolic \(Y\in\mathscr B\), of
+volume greater than \(V_0\), distinguishing all the marked
+pairs simultaneously.
+\end{lemma}
+\begin{proof}
+Use a split union of the chosen diagrams, with a separate
+nonnegative integer variable \(n_j\) for the multiplicity
+of each knot pair on each meridian. If all variables for
+one diagram are set to zero its normalized invariant is
+one, since the ordinary Kirby meridians force the unit on
+every original component by \eqref{eq:kirby}. The normalized
+invariant of the split union is the product for the individual
+diagrams, by \eqref{eq:surgery}. Each marked difference is
+therefore a nonzero function of these variables: isolate
+its own diagram and set the others to zero.
+
+For every category, each fixed choice of the surgery colors
+contributes a constant times \(\prod_j b_j^{n_j}\), where
+all \(b_j>0\) by \eqref{eq:torus}. Combine equal vectors
+of bases in each difference and put \(n_j=n^j\), indexing
+from one. The real exponent polynomials
+\(\sum_j(\log b_j)n^j\) now differ by nonconstant polynomials.
+One is eventually strictly largest, with unbounded gap from
+all the others. Its coefficient is nonzero, so the difference
+is nonzero for every sufficiently large \(n\). Choose one
+such \(n\) for the finite list and apply
+Lemmas~\ref{lem:hyper} and \ref{lem:standard}.
+\end{proof}
+
+Apply Proposition~\ref{prop:recover} to the whole finite
+list with this common level and these same knots. The proof
+of Theorem~\ref{thm:integral}(2) provides the hypotheses of
+Lemma~\ref{lem:one} for every pair with inequivalent
+\(\mathcal R_{\mathcal W}\). This proves the simultaneous
+assertion. Lemma~\ref{lem:standard} also proves that
+Theorem~\ref{thm:integral}(2), including its converse in
+part (3), holds with the smaller testing class \(\mathscr B\).
+
+\begin{corollary}\label{cor:signed}
+Let \(\C,\E\) be arbitrary complex modular categories. In
+each of them suppose that only the unit has integer categorical
+dimension among the simple objects. Then equality of normalized
+values on integral homology spheres is equivalent to ribbon
+equivalence. If in each category only the unit has integer
+\emph{squared} categorical dimension, it suffices to test on
+\(\mathscr B\), and one such manifold separates any finite list
+of pairwise inequivalent categories satisfying this stronger
+condition. All these tests allow restriction to hyperbolic
+manifolds of volume greater than \(V_0\).
+\end{corollary}
+\begin{proof}
+In either case Proposition~\ref{prop:recover} gives the same
+\(\kappa\) in both categories, using the corresponding
+polynomial for the whole list. A zero-framed Hopf link gives
+\(1/\Delta_{\C}\), hence \(D\) by the positive square-root
+convention. We now have the unnormalized \(K\), and the
+positive unit-framed unknot gives \(D\xi\). Thus all closed
+values agree by \eqref{eq:surgery}. The parity of
+Theorem~\ref{thm:RT} must be trivial, since
+Lemma~\ref{lem:invertible} represents it by an invertible of
+dimension \(1\) or \(-1\). This proves the equivalence.
+For squared dimensions the distinguishing surgeries have
+exactly the form required in Lemma~\ref{lem:one}.
+\end{proof}
+
+\subsection{A primitive value without positivity}
+
+For arbitrary modular \(\C\) let \(F_0(\C)\) be the field
+generated over \(\mathbb Q\) by all \(K_{\C}(L)\). It is
+also generated by all the \(\kappa_{\C}(L)\), since a
+zero-framed unknot gives \(\Delta_{\C}\) in the first
+normalization and the zero-framed Hopf link gives
+\(1/\Delta_{\C}\) in the second.
+Moreover \(F_0(\C)\) is generated by the normalized values
+on rational homology spheres. Indeed for a nonsingular
+linking matrix \(A\), the integer \(m-\sgn A\) is even,
+and \(D\xi=K_{\C}(U_{+1})\) for the positive unit-framed
+unknot. Thus \eqref{eq:surgery} gives one inclusion.
+For the other, adjoining a zero-framed auxiliary unknot
+of linking number \(e\) at each component as in
+Lemma~\ref{lem:K} produces a rational homology sphere with
+\(z_{\C}(M)=K_{\C}(L)\).
+
+\begin{proposition}\label{prop:primitive}
+If the unit is the only simple of \(\C\) with
+\(d_i^2\in\mathbb Z\), the field \(F_0(\C)\) is generated
+by a single \(z_{\C}(Y)\) with \(Y\) hyperbolic in
+\(\mathscr B\) of volume greater than \(V_0\).
+\end{proposition}
+\begin{proof}
+The algebraicity argument of Proposition~\ref{prop:fields}
+applies to these ribbon evaluations. Take a finite Galois
+extension containing the structural constants of a split
+model, its pivotal and braiding data and the simple dimensions.
+Every embedding of \(F_0(\C)\) extends to the common field.
+Use a common level and common knots for the full list of
+conjugate categories.
+Each conjugate category still satisfies the hypothesis,
+since the property that an algebraic number is a rational
+integer is Galois invariant. Distinct embeddings differ on
+some \(\kappa_{\C}(L)\), so Proposition~\ref{prop:recover}
+provides a distinguishing surgery with the indicated ribbon
+knots. The signature there is zero and the number of surgery
+components is even. Consequently the normalized value at
+that surgery is carried by every embedding to the corresponding
+conjugate value, with no choice of a square root involved.
+Lemma~\ref{lem:one} separates all the embeddings on one
+manifold. Hyperbolic replacement preserves each value, hence
+also these equalities. A value with that many distinct
+conjugates generates the field.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:single}]
+For \(\C=\Z(\A)\) we have \(\xi=1\) and \(D=\Dim(\A)\)
+by \cite[Example 6.9]{DGNO}.
+Thus \(D=K_{\C}(U_{+1})\) is already in \(F_0(\C)\), and
+\eqref{eq:surgery} identifies this field with the field
+of all \(\TV_{\A}(M)\), using the value at \(S^3\) in the
+reverse inclusion. To obtain one generator with the
+\emph{unnormalized} invariant, apply the proof of
+Lemma~\ref{lem:one} to the differences between embeddings
+of \(\TV_{\A}\). When the images of \(D\) differ, setting
+all variables to zero already distinguishes the embeddings.
+When they agree, some \(\kappa_{\C}(L)\) distinguishes
+them and the corresponding surgery supplies the term as
+before. Multiplication by the constants \(1/D\) changes
+none of the positive bases. This proves the field assertion.
+
+For a finite list of different Morita classes, choose the
+level and knots simultaneously for all centers. Equality of
+all \(\kappa_{\C}\) for two centers would give equality of
+\(\Delta_{\C}\) and all \(K_{\C}\), hence of all closed
+values by \eqref{eq:surgery}, contradicting
+Theorem~\ref{thm:TV}. Thus the same argument separates
+the list, with both normalizations if desired.
+
+Finally consider the Haagerup--Izumi rules over an abelian
+group \(A\) of odd order \(n\), written additively. With
+invertibles \(\alpha_g\) and a noninvertible \(\rho\) one has
+\[
+ \rho\alpha_g=\alpha_{-g}\rho,\qquad
+ \rho^2=\one+\sum_{g\in A}\alpha_g\rho .
+\]
+In any spherical realization the invertible dimensions are
+one by odd order, and \(d=d_\rho\) satisfies \(d^2=1+nd\).
+Both roots are irrational. An object with dimension \(a+bd\),
+for nonnegative integers \(a,b\), has square of dimension
+\(a^2+b^2+(2ab+nb^2)d\), irrational if \(b>0\).
+It remains to check that no nonunit central simple forgets
+to a sum of invertibles.
+
+Write such an underlying object as \(\bigoplus_g V_g\alpha_g\).
+The half-braiding past \(\rho\) sends the multiplicity space
+at \(g\) to the one at \(-g\), by the first fusion rule.
+Moving past \(\rho^2\) by two successive crossings returns it
+to \(g\). Naturality for an inclusion \(\rho\hookrightarrow\rho^2\)
+therefore forces \(g=-g\) whenever \(V_g\ne0\). Only zero is
+possible. For the object \(V_0\one\), the matrix \(U\) of
+the half-braiding past \(\rho\) satisfies \(U^2=U\) by the
+same inclusion, so \(U=1\). Since \(\rho\) tensor-generates
+the category, this is a direct sum of units in the center.
+The argument uses no restriction on the pointed associator.
+\end{proof}
+
+\subsection{Fields when the weakly integral part is solvable}
+
+\begin{corollary}\label{cor:fields}
+In the setting of Proposition~\ref{prop:solv}, put
+\(F=\mathbb Q(\kappa_{\mathcal R}(L):L\text{ a framed link})\).
+The fields of normalized values on smooth contractible boundaries
+and on integral homology spheres are respectively
+\[
+ F,\qquad F(\xi_{\C}^8).
+\]
+Each is generated by one value in its indicated class, which
+may be chosen hyperbolic of volume greater than \(V_0\).
+For the first field the manifold may also be chosen in
+\(\mathscr B\).
+\end{corollary}
+\begin{proof}
+Proposition~\ref{prop:recover} and \eqref{eq:condense} give
+the lower bound \(F\) already on \(\mathscr B\).
+Proposition~\ref{prop:super} gives \(\Delta_{\mathcal R}\in F\)
+by its two Hopf links. The \(K3\) diagram used after
+Proposition~\ref{prop:solv} gives \(\xi_{\C}^{16}\in F\).
+Thus \eqref{eq:mainR}, with \(m\) even, gives both upper
+bounds. The nonvanishing \(E_8\) presentation used there
+gives the remaining generator \(\xi_{\C}^8\) from an
+integral homology sphere.
+
+Take a common finite normal field of definition including
+the charges and total dimensions. For two embeddings
+different on \(F\), the rational combinations of
+Proposition~\ref{prop:recover} supply a distinguishing
+surgery. All its conjugate bases remain positive, and
+the proof of Lemma~\ref{lem:one} gives one generator for
+\(F\). For the second field include the fixed nonzero
+\(E_8\) example as a split summand. Embeddings different
+on its value are distinguished with the other variables
+zero. If their values there agree, a difference on
+\(F(\xi_{\C}^8)\) requires a difference on \(F\).
+Multiplication by the common nonzero value preserves
+the distinction for that pair. The same exponential
+polynomial argument now applies. Hyperbolic replacement
+of a single resulting manifold preserves its numerical
+value and hence all embeddings of that value.
+\end{proof}
+
+\subsection{Arbitrarily many necessary values}
+
+\begin{proposition}\label{prop:manyfields}
+For every \(r\ge1\) there is a unitary pointed fusion
+category whose field of closed-manifold values has degree
+\(2^r\) and needs precisely \(r\) such values as generators.
+\end{proposition}
+\begin{proof}
+Choose distinct primes \(p_1,\ldots,p_r\) congruent to one
+modulo four. At each \(p\), let \(u\) generate
+\(H^1(B\mathbb Z/p;\mathbb F_p)\), let \(\beta\) be the
+Bockstein for \(\mathbb Z/p^2\), and take the associator
+class obtained from \(u\smile\beta u\) by sending
+\(1\in\mathbb F_p\) to \(\zeta_p\).
+Use the Deligne product of the resulting pointed categories.
+For each factor the pointed state sum is
+\[
+ \frac1p\sum_{a\in H^1(M;\mathbb F_p)}
+    \zeta_p^{\langle a\smile\beta a,[M]\rangle}.
+\]
+Indeed the edge constraints say that a labeling is a
+one-cocycle. The tetrahedral weights evaluate the pullback
+of the associator on the fundamental class, and vertex
+normalization leaves the coefficient \(1/p\) for each
+cohomology class. Reversing the associator convention
+negates the exponent and gives the same sum.
+
+The exponent is a quadratic form. Diagonalizing it over
+\(\mathbb F_p\), a radical direction gives a factor \(p\)
+and a nonzero diagonal entry gives \(\pm\sqrt p\) by
+the quadratic Gauss sum formula. Therefore every single
+value for the product is rational times the square root
+of a product of some of the primes. On \(L(p,1)\) the
+cohomology in degree one is one-dimensional for that
+prime, with nonzero Bockstein: a homomorphism
+\(\mathbb Z/p\to\mathbb Z/p^2\) reduces to zero.
+Poincar\'e duality then makes the quadratic coefficient
+nonzero. The other primes give only rational factors.
+Thus the listed lens spaces give all \(r\) square roots.
+Their independent square classes give degree \(2^r\),
+whereas adjoining one manifold value raises degree by
+at most two.
+\end{proof}
+
+\section{Finite groups on integral homology spheres}\label{sec:finite}
+
+\subsection{The perfect central quotient}
+
+For a connected closed oriented three-manifold \(Y\),
+\[
+ z_{\Z(\Vect_G)}(Y)=h_G(Y).
+\]
+Indeed the pointed state sum counts flat labelings. Gauge the
+labels of a spanning tree to the identity. Each homomorphism
+leaves one free vertex gauge per vertex other than the root.
+This gives \(h_G(Y)/|G|\) before normalization.
+
+On an integral homology sphere the image of every homomorphism
+is perfect, hence contained in \(P_G\). Furthermore every
+homomorphism to \(G_0\) has a unique lift to \(P_G\). In fact
+the obstruction to lifting the corresponding flat bundle through
+the central extension lies in \(H^2(Y;Z(P_G))=0\), and the
+difference between lifts lies in \(H^1(Y;Z(P_G))=0\). One can
+see this directly by lifting edge labels, whose products around
+the triangles give a central two-cocycle. Correct the lifts by
+a one-cochain and gauge along a spanning tree. Thus
+\begin{equation}\label{eq:groups}
+ h_G(Y)=h_{G_0}(Y).
+\end{equation}
+An element of \(P_G\) central modulo \(Z(P_G)\) defines by
+commutation a homomorphism from \(P_G\) to its center. This
+homomorphism is trivial by perfection. Hence \(G_0\) is
+centerless as asserted. Theorem~\ref{thm:TV} now gives
+(3) implies (1) in Theorem~\ref{thm:groups}, since Morita
+equivalence preserves global dimension. Clearly (1) implies (2).
+
+To prove the converse, it remains to treat perfect centerless
+groups. Our argument reconstructs the counts on all closed
+oriented three-manifolds. We will use the following restricted
+class of knots throughout.
+
+\subsection{Knots in boundaries of contractible fillings}
+
+Take pairs \((Y,K)\) where \(Y=\partial X\) belongs to
+\(\mathscr B\) and the oriented knot \(K\) bounds a smooth
+proper disk in the chosen \(X\) with \(X\times I\cong B^5\).
+Here \(I=[0,1]\). Give \(K\) the zero framing. This class of
+pairs is closed under connected sum of knots, by boundary
+connected sum of the fillings and disks. It is also closed
+under \((n,1)\) cabling for every positive integer \(n\).
+Take \(n\) parallel disks and join consecutive ones by the
+\(n-1\) oriented bands of the braid
+\(\sigma_1\cdots\sigma_{n-1}\) in a boundary collar. The
+result is a disk. The disk framing is the zero framing since
+\(X\) is contractible.
+
+\begin{lemma}\label{lem:disks}
+Start with an even framed link \(L\) in \(S^3\). Put a
+zero-framed small meridian on each component. For each
+meridian take its connected sum with a knot in a pair
+\((Y_j,K_j)\) as above, including the connected sum of the
+ambient manifolds. Surgery on the entire diagram gives a member
+of \(\mathscr B\).
+\end{lemma}
+\begin{proof}
+Let \(X\) be the boundary connected sum of the chosen fillings
+and let \(N\) be the exterior in \(X\) of the disjoint disks
+for the knotted meridians. Its boundary gives the indicated
+zero surgeries. Attach the two-handles along \(L\) to obtain
+a filling \(X'\). We compare these handles with the ones
+that restore the removed disk neighborhoods to \(N\).
+
+Each attaching circle of \(L\) is freely homotopic to the
+corresponding small disk meridian already in the exterior of
+the knots in \(\partial X\). The closing paths used in
+Lemma~\ref{lem:fill} are still in the original punctured
+three-sphere. After taking products with \(I\), the attaching
+links are isotopic in \(\partial(N\times I)\) by the general
+position argument of Lemma~\ref{lem:standard}. Their normal
+framings agree up to homotopy. Indeed use the restriction of
+the spin structure on \(X\times I\). The restoring handles
+admit this spin structure by construction. The handles along
+\(L\) also admit it since their attaching data lie in the
+original punctured three-sphere with its standard spin structure
+and their framings are even. Of the two classes of normal
+framings of a circle in a spin four-manifold, exactly one
+allows the spin structure to extend over a five-dimensional
+two-handle. A generator of \(\pi_1(\mathrm{SO}(3))\) changes
+the induced spin structure on the circle. Thus
+\(X'\times I\cong X\times I\cong B^5\).
+\end{proof}
+
+\subsection{The peripheral counts}
+
+Fix a finite perfect centerless group \(G\). For a pair
+\((Y,K)\) and commuting \(x,b\in G\), let \(f_K(x,b)\) be the
+number of homomorphisms from the knot group in \(Y\) taking
+a based meridian and preferred longitude to \(x,b\), divided
+by \(h_G(Y)\). We suppress \(Y\) and \(G\) in this notation.
+For fixed \(x\), these numbers are a class function of
+\(b\in C_G(x)\). For an irreducible complex character \(\chi\)
+of that centralizer put
+\[
+ q_{x,\chi}(K)=\frac{1}{\chi(1)}
+      \sum_{b\in C_G(x)} f_K(x,b)\chi(b).
+\]
+These are the central character evaluations of the normalized
+version of Eisermann's knot colouring polynomial
+\cite[\S2]{Eis}. The coordinate \(q_{1,\mathrm{triv}}\) is
+always one, since filling the meridian recovers \(Y\). Call
+this the unit coordinate.
+
+Under connected sum, the two meridians are identified and
+the longitudes are multiplied. Thus the functions at fixed
+\(x\) convolve and the \(q\)'s multiply, by Schur's lemma.
+The unknot in \(S^3\) gives all \(q\)'s equal to one.
+In particular we can interpolate on any finite collection
+of these coordinates, allowing more than one group. On the
+finite set of coordinates select, for each coordinate which
+differs from the unit on some pair, one such pair \(K\).
+Multiply the corresponding factors
+\[
+ \frac{q(K)-q_{x,\chi}(K)}{1-q_{x,\chi}(K)},
+\]
+where \(q(K)\) is viewed as a function on the set of
+coordinates and \((x,\chi)\) is the coordinate selected for
+that factor. The resulting polynomial, expanded using
+connected sums, is a linear combination of actual pairs.
+It takes the value one precisely on coordinates agreeing with
+the unit on every pair, and zero elsewhere.
+
+\subsection{Separating nontrivial meridian images}
+
+\begin{lemma}\label{lem:perfect}
+For \(G\) perfect and centerless, only the unit coordinate
+is one on all the allowed pairs.
+\end{lemma}
+\begin{proof}
+We first consider \(x=1\). A nontrivial finite perfect
+group has an element \(u\) normally generating it. Indeed its
+distinct maximal normal subgroups give a surjection onto the
+product of the corresponding nonabelian simple quotients.
+To see surjectivity, add the factors one at a time. If the
+kernel of projection onto the preceding product has trivial
+image in the new factor, the new quotient factors through
+that product. A surjection from a product of nonabelian simple
+groups onto a nonabelian simple group factors through a single
+factor, since the images of the factors are commuting normal
+subgroups. This repeats a kernel. Thus one can take \(u\)
+nontrivial in every factor.
+
+The peripheral realization theorem of Johnson and Livingston
+in the one-component case of \cite[Theorem 1.5]{KL} gives a
+knot \(J\) in \(S^3\) and a surjection onto \(G\) with meridian
+\(u\) and preferred longitude \(u^{-1}\). The two elements
+commute, their Pontryagin product factors through
+\(H_2(\mathbb Z)=0\), and perfection kills the abelianization
+and the target of the Johnson--Livingston obstruction.
+For \(J\#(-J)\) send the second factor through its abelianization
+with the same meridian. The total longitude still maps to
+\(u^{-1}\), so the map descends to \(+1\) surgery.
+
+Equivalently, give \(J\#(-J)\) framing zero and a small
+meridian framing \(-1\). Lemma~\ref{lem:standard} gives
+a filling with standard interval product. Take as \(K\) the
+boundary of the cocore of the last handle. It maps to \(u\)
+up to conjugacy and orientation, since the \(-1\) filling
+identifies the meridian of the last circle with its longitude,
+a meridian of \(J\#(-J)\). For nontrivial \(\chi\),
+\(q_{1,\chi}(K)\) averages the normalized character of
+the image of \(K\) over all homomorphisms from \(\pi_1(Y)\).
+Each term has real part at most one and the displayed
+surjection gives strict inequality, since \(u\) normally
+generates \(G\).
+
+Next let \(x\) lie outside the Fitting subgroup \(F(G)\),
+the largest nilpotent normal subgroup. Starting at \(G\),
+repeatedly take the normal closure of \(x\) in the preceding
+group until the chain stabilizes at \(H\). If \(H\) is cyclic,
+then \(x\in F(G)\), since the Fitting subgroup at each step is
+characteristic and hence lies in that of the preceding group.
+Thus \(H\) is noncyclic and normally generated by \(x\).
+By \cite[Proposition 2.3]{KL} there exists a knot in \(S^3\)
+whose group maps onto \(H\) with meridian \(x\).
+
+Represent the knot by a closed braid \(\beta\), stabilizing
+until the strand number \(\ell\) is a prime greater than
+\(|G|\). Its permutation is an \(\ell\)-cycle. A group coloring
+is a fixed tuple of the braid action on \(G^\ell\). There is
+a nonconstant fixed tuple with first entry \(x\), since a
+constant tuple gives cyclic image. We will arrange that
+\emph{all} longitude images are trivial without losing this
+tuple.
+
+Record the transports along the strands as well as the
+tuple of meridian images. At a crossing the underpassing
+meridian is conjugated by the overpassing one or its inverse.
+Record this conjugating element along the underpassing
+strand, using the identity on the overpassing strand.
+Under composition the transports multiply along the
+permuted strands. Thus the braid acts by a permutation on
+the finite set of tuples, with an element of
+\(G^\ell\rtimes S_\ell\) over each tuple. In particular this
+augmented action has finite order \(s\). At a fixed tuple
+the ordered product of the transports around the cycle is
+the image of a blackboard longitude, up to orientation and
+conjugation. This is the Wirtinger longitude formula, obtained
+by following a parallel copy through the undercrossings.
+
+Write \(s=\ell^a t\) with \(\ell\nmid t\), and use the braid
+\(\beta^{t|G|}\). It still closes to a knot, since its
+permutation is an \(\ell\)-cycle. The given tuple stays fixed.
+At every fixed tuple the transport with permutation has
+\(\ell\)-power order. Its \(\ell\)-th power belongs to
+\(G^\ell\), which has order prime to \(\ell\), so this power
+is the identity. Each cycle product is therefore one. The
+writhe is a multiple of \(|G|\), so the preferred longitude
+also has image one. For a prescribed meridian \(x\), the
+constant tuple and the nonconstant tuple now both contribute
+one to \(q_{x,\chi}\), and all other terms are one. Taking
+the connected sum with the reverse mirror gives a slice knot
+and preserves the strict inequality. Indeed the mirror has
+the same trivial-longitude property and at least the constant
+coloring.
+
+Finally suppose \(1\ne x\in F(G)\). Use induction on the
+number of distinct prime divisors of the order of \(x\).
+Choose \(p\) among them and let \(n\) be the full \(p\)-part
+of \(|G|\). We use the \((n,1)\) cable of a variable companion.
+Write \(b\) for the image of the companion longitude. With
+\(x\) the cable meridian image, the cable space imposes
+\begin{equation}\label{eq:cable}
+ [x,(xb)^n]=1,\qquad m=(xb)^n b^{-n},
+\end{equation}
+where \(m\) is the companion meridian image. Each admissible
+\(b\) fixes all the images in the cable space uniquely.
+Indeed present this space as the mapping torus of a disk
+with \(n\) punctures. For consecutive meridians \(a_i\)
+with \(a_1=x\), put \(m=a_1\cdots a_n\). With the direction
+of the braid chosen accordingly, its rotation acts by
+\(a_i\mapsto a_{i+1}\) for \(i<n\) and
+\(a_n\mapsto m^{-1}a_1m\). Thus \(a_i=b^{i-1}xb^{1-i}\),
+giving exactly \eqref{eq:cable}. In particular \((xb)^n\)
+commutes with \(b\), so \(m\) is a product of commuting
+elements of orders prime to \(p\). It is a product of
+conjugates of \(x\) as well. In the nilpotent normal subgroup
+\(F(G)\) the Sylow factors are characteristic. Hence \(m\)
+has prime support contained in that of \(x\) with \(p\)
+removed.
+
+Use the interpolating linear combination of companions
+described above, for all coordinates of \(G\). By induction
+all its coordinates at such \(m\ne1\) vanish. Character
+inversion then gives zero peripheral function there. At
+\(m=1\) only the trivial character remains by the first part
+of the proof, giving the constant function \(1/|G|\) on \(G\).
+Cabling is linear on these normalized peripheral functions,
+since the ambient manifold stays fixed and the cable space
+is glued along the peripheral torus. Each surviving \(b\)
+contributes \(1/|G|\) times a normalized character of the
+cable longitude, of absolute value at most one before the
+factor \(1/|G|\). Since \(m=1\), \eqref{eq:cable} forces
+\([x,b^n]=1\). Thus the absolute value of the resulting
+coordinate is at most
+\[
+ \frac{|\{b\in G:[x,b^n]=1\}|}{|G|}<1 .
+\]
+The \(n\)-th powers generate \(G\), because the quotient
+by the subgroup they generate has \(p\)-power exponent and
+is a finite perfect \(p\)-group, hence trivial.
+Also \(x\) is noncentral. This proves the strict inequality.
+A coordinate agreeing with the unit on every pair would have
+given one, since the coefficients of the linear combination
+sum to one. This completes the induction.
+\end{proof}
+
+\subsection{Recovery of the unrestricted counts}
+
+Suppose condition (2) of Theorem~\ref{thm:groups} holds. By
+\eqref{eq:groups} replace the groups by their perfect
+centerless quotients, again denoted by \(G,H\). By
+Lemmas~\ref{lem:hyper} and \ref{lem:standard} the counts agree
+on every \(Y\in\mathscr B\). Thus the denominators \(h_G(Y)\)
+and \(h_H(Y)\) used to normalize each pair agree. Apply
+interpolation simultaneously to the coordinates of both
+groups. By Lemma~\ref{lem:perfect} and character inversion,
+the resulting peripheral function for \(G\) is
+\[
+ f_*(x,b)=\frac{\mathbf 1_{\{x=1\}}}{|G|},
+\]
+and similarly for \(H\) with exactly the same coefficients.
+
+Apply Lemma~\ref{lem:disks} to an arbitrary even surgery
+presentation \(L\) with \(m\) components and result \(M\).
+Use the linear combination independently on each meridian,
+dividing each actual surgery count by the product of the
+corresponding \(h_G(Y_j)\). The result is
+\begin{equation}\label{eq:hrec}
+ |G|^{-m}h_G(M).
+\end{equation}
+Indeed cutting at each connected sum identifies the two
+meridians and multiplies the longitudes. The function \(f_*\)
+forces the small circle's meridian image to be one. Filling
+that meridian restores the exterior of the original link,
+so the remaining surgery relations are exactly those for
+\(M\). For each such representation the zero surgery on a
+small circle prescribes the companion longitude image as the
+inverse of the small circle's longitude image. Its weight is
+\(1/|G|\) regardless of that image. This proves \eqref{eq:hrec}.
+
+The two answers agree. Taking a zero-framed Hopf link, whose
+surgery is \(S^3\), gives \(|G|=|H|\). Kaplan's theorem gives
+an even presentation for every connected closed oriented
+three-manifold, so all counts agree. Theorem~\ref{thm:TV}
+gives (3). When compared with the trivial group this says
+that the counts are identically one exactly when \(G_0=1\),
+or equivalently when \(G\) is solvable.
+
+Finally, for a finite list choose a separating member \(Y_j\)
+of \(\mathscr B\) for every inequivalent pair and take the
+connected sum of \(n^j\) copies of each, with indices starting
+at one. The counts multiply under connected sum. For each
+marked pair the logarithm of their ratio is a nonzero real
+polynomial in \(n\). Avoid all its roots for all pairs, then
+apply the simultaneous hyperbolic replacement preserving
+\(\mathscr B\). This proves Theorem~\ref{thm:groups}.
+
+\subsection{Counting homomorphisms and quotient kernels}
+
+We first prove parts (2) and (3) of
+Theorem~\ref{thm:complexity} on \(\mathscr B\), without
+the hyperbolicity and volume requirements.
+The linear combination in \eqref{eq:hrec} can have exponentially
+many terms if expanded independently on all the meridians.
+Instead, use the same knot on every meridian and interpolate
+on the multiplicities of the resulting coordinates.
+
+Fix a nontrivial finite perfect centerless group \(G\), and
+let \(I_G\) index all pairs \((x,\chi)\) used in
+Lemma~\ref{lem:perfect}, up to conjugation. Write \(0\) for
+the unit coordinate. For a nonempty multiset of nonunit
+coordinates \(i_1,\ldots,i_r\), the product
+\begin{equation}\label{eq:productq}
+ \prod_{j=1}^r q_{i_j}(K)
+\end{equation}
+is not identically one on the allowed pairs. In fact this is
+a single coordinate for \(G^r\) with the tuple of meridian
+images and the external tensor product of the characters.
+The peripheral counts and normalizations factor. Since
+\(G^r\) is again perfect and centerless, the assertion follows
+from Lemma~\ref{lem:perfect}.
+
+There is a \emph{fixed finite} collection of pairs \(K_1,\ldots,K_s\)
+that detects all these products at once. First keep one
+witness for every coordinate that ever vanishes. On the
+remaining nonunit coordinates indexed by \(J\), evaluation
+at a pair \(K\) defines a homomorphism
+\[
+ \mathbb Z^J\longrightarrow k^\times,\qquad
+ \alpha\longmapsto \prod_{i\in J}q_i(K)^{\alpha_i},
+\]
+where \(k\) is a fixed cyclotomic field containing all the
+character values. Modulo its finite group of roots of unity,
+the kernels are saturated sublattices. Choose a finite
+intersection of minimal rank. Every further intersection
+is the same, since a proper saturated sublattice has smaller
+rank. On this intersection all homomorphisms have values in
+the finite group of roots of unity, giving only finitely many
+distinct restrictions. Keep one witness for each restriction.
+Together these choices give the desired collection by
+\eqref{eq:productq}. This is an existence argument for each
+fixed target group. The chosen diagrams are constants in
+the reduction.
+
+For a link \(L\) with \(m\) components use on every meridian
+the connected sum of \(n_j\) copies of \(K_j\), for
+\(1\le j\le s\), allowing zero copies. Divide the resulting
+count by \(\prod_j h_G(Y_j)^{mn_j}\). Linearity in each
+peripheral function, as in \eqref{eq:hrec}, and character
+inversion express this answer as a sum of terms
+\[
+ c_\alpha \prod_{j=1}^s b_{\alpha j}^{n_j},\qquad
+ b_{\alpha j}=\prod_{i\in I_G}q_i(K_j)^{\alpha_i},
+ \qquad \sum_{i\in I_G}\alpha_i=m ,
+\]
+where all multiplicities are nonnegative, with \(0^0=1\).
+Only the all-unit multiset has \(b_{\alpha j}=1\) for every
+\(j\). Its coefficient is exactly \eqref{eq:hrec}.
+
+There are at most \((m+1)^{|I_G|}\) multisets. For each
+other multiset choose one coordinate \(j\) with
+\(b_{\alpha j}\ne1\) and multiply the factors
+\((T_j-b_{\alpha j})/(1-b_{\alpha j})\). Each monomial
+\(\prod_j T_j^{n_j}\) of this product calls for the indicated
+oracle answer. Both the degrees and the number of monomials
+are polynomial in \(m\), since \(s\) is fixed. The \(b_{\alpha j}\)
+have bit size \(O(m+1)\) in a fixed number field. Clearing the
+denominators of the polynomially many linear factors before
+multiplication bounds every intermediate coefficient by
+polynomial bit size. Exact arithmetic therefore suffices in
+polynomial time.
+
+By Galindo \cite[Proposition 4.3 and the proof of Theorem 6.2]{Gal},
+evaluation for a fixed anomaly-free nonpointed modular category
+is \(\#\mathrm P\)-hard already on a polynomially constructed
+family of zero-framed diagrams. Apply this to \(\Z(\Vect_G)\),
+which is anomaly-free and contains \(\operatorname{Rep}(G)\),
+with a simple of dimension greater than one. Its invariant
+is \(h_G/|G|\). The preceding interpolation reduces evaluation
+on those diagrams to counts on \(\mathscr B\).
+All diagrams in this reduction have polynomial size. Each
+pair can be encoded once and for all by surgery on an integral
+framed link with a marked knot. A connected sum is made along
+standard arcs in disjoint balls, and zero framings in the
+resulting manifolds add. The adjustments between these and
+diagram framings thus have polynomial size. Conversion to
+triangulations takes polynomial time by the construction in
+\cite[proof of Proposition 4.4]{Gal}. One can remove local
+kinks and arrange a cancelling pair of crossings on any
+isolated component before applying that construction.
+
+For arbitrary nonsolvable \(G\), apply this result to \(G_0\)
+and use \eqref{eq:groups} on the oracle inputs. For a
+nontrivial perfect \(G\), there is also a reduction to counts
+of quotient kernels. Fix a \(Y_*\in\mathscr B\) admitting
+a surjection onto \(G\), by the construction with the
+normally generating element in Lemma~\ref{lem:perfect}.
+That construction used only perfection. Write
+\(a_H=h_H(Y_*)\) for each subgroup \(H\le G\). Then
+\(a_G>a_H\) for every proper \(H\), since the surjection is
+missed. With \(Q_G(M)\) denoting the number of quotient
+kernels and \(\mu\) the subgroup lattice M\"obius function,
+\[
+ |\operatorname{Aut}(G)|\,Q_G(M\mathbin{\#} kY_*)
+  =\sum_{H\le G}\mu(H,G)h_H(M)a_H^k ,
+\]
+where \(kY_*\) denotes a connected sum of \(k\) copies.
+Indeed inversion counts epimorphisms and each kernel has
+\(|\operatorname{Aut}(G)|\) epimorphisms. Group equal bases
+and use a Vandermonde system at consecutive \(k\) starting
+at zero. The coefficient of \(a_G^k\) is \(h_G(M)\).
+All added summands are fixed and \(\mathscr B\) is preserved.
+
+Both counts belong to \(\#\mathrm P\) on triangulated
+manifolds. Guess the images of the generators in a presentation
+from the two-skeleton and test the relations. For quotient
+kernels also test surjectivity and keep the lexicographically
+first tuple under \(\operatorname{Aut}(G)\), a fixed group.
+These verifiers apply without any topological promise on
+the input manifold.
+
+To see the obstruction to a parsimonious reduction, let \(S\)
+be a nonabelian finite simple group. For every finitely
+generated group \(\Gamma\),
+\begin{equation}\label{eq:binomial}
+ Q_{S^r}(\Gamma)=\binom{Q_S(\Gamma)}{r},
+\end{equation}
+using the same notation for the count on groups. Indeed
+surjections onto \(S\) with distinct kernels give a
+surjection onto their product by the simple quotient argument
+in Lemma~\ref{lem:perfect}. Their intersection determines the
+unordered set of kernels, since each simple quotient of the
+product comes from one factor. For \(r=2\) the answer never
+equals two. Even the constant counting function two therefore
+admits no parsimonious reduction to this target.
+
+\subsection{A polynomial hyperbolic replacement}
+
+For the complexity statement we need control over the size
+of the diagrams in the hyperbolic replacement. We give a
+construction using the local ribbon systems of Myers
+\cite[\S\S2--3]{Myers}.
+
+\begin{lemma}\label{lem:effective}
+Fix finitely many finite groups. From a triangulated
+reducible oriented integral homology sphere \(Y\), one can
+construct in polynomial time a triangulated closed hyperbolic
+integral homology sphere \(Y'\) with a bijection of
+homomorphisms to each of the groups, preserving image and
+commuting with target automorphisms. If \(Y\in\mathscr B\),
+then \(Y'\in\mathscr B\).
+\end{lemma}
+\begin{proof}
+We first construct a knot \(J\) in \(Y\) with excellent
+exterior and a ribbon disk, keeping track of its zero framing.
+Here an excellent exterior has, in particular, the
+irreducibility, boundary incompressibility, atoroidality
+and absence of essential annuli needed for hyperbolization.
+
+Use a genuine simplicial triangulation, subdividing if
+necessary. Take the Heegaard splitting by neighborhoods of
+the primal and dual graphs. Put a small hexagon in a disk of
+the common surface. In each handlebody use three alternate
+edges as disjoint boundary arcs, using the other three on
+the other side. For each of its three arcs we want a ribbon
+half-disk in the sense of \cite[\S3]{Myers}, with that edge
+as its boundary arc on the surface and the rest of its
+boundary a properly embedded arc in the handlebody. We
+require the three proper arcs together to have excellent
+exterior in the handlebody.
+
+Here is a construction from bounded pieces. Expand vertices
+of the graph spines into trivalent trees and cut across
+every edge of the resulting trivalent graphs. The original
+degrees are at least four. This cuts each handlebody into
+balls with three disk faces per ball. The hexagon is chosen
+off the boundaries of all cutting disks on both sides, so
+on either side the initial three arcs lie in one root ball.
+
+In each graph traverse an Euler circuit of the directed graph
+with both orientations of each edge, starting at the root.
+Assign a separate short arc in the corresponding cutting disk
+to each traversal. On the boundaries of the balls prescribe
+ribbon bands joining the first hexagon edge to the first
+traversal arc and joining the incoming and outgoing arcs of
+every successive visit. End with a ribbon half-disk at the
+last incoming arc. Prescribe half-disks at the two unused
+hexagon edges as well. This is exactly a finite list of
+boundary arcs, some paired for bands and the others for
+half-disks. In each ball there are six arcs on disk faces
+and at most three more on the original surface. By the
+excellent ribbon arcs property of a ball
+\cite[Lemma 3.4]{Myers}, these data have a realization with
+excellent tangle exterior. Use disjoint ribbon disks as in
+that property. On sewing the pieces along the short arcs,
+the bands follow a single path ending at the last half-disk.
+Thus the resulting surfaces are three ribbon half-disks.
+The seams can be kept disjoint from the ribbon singularities.
+
+For the exterior, glue all the ball pieces in each handlebody
+at once. Every interface is a disk with four holes, from the
+endpoints of its two short arcs. In each tangle exterior the
+complementary boundary pieces are formed from a possibly
+further punctured pair of pants and annuli around tangle
+strands. Neither the interfaces nor their complements have
+disk components. As the boundary of each excellent piece is
+incompressible, both parts are incompressible there. The
+gluing lemma \cite[Lemma 2.1]{Myers}, which allows a disconnected
+cutting surface, gives excellence on each side. Glue the
+two exteriors along the Heegaard surface with six holes.
+The remaining boundary pieces on either side are annuli.
+The same lemma applies again. The six proper arcs form
+one knot \(J\), bounding the ribbon disk obtained by joining
+the six half-disks to the little hexagon. Pushing the ribbon
+disk into a collar gives an embedded slice disk there.
+Its normal push-off on the boundary is the zero framing.
+Indeed a normal vector field on the oriented immersed disk
+remains transverse when its sheets are separated by height
+in the collar, and gives an extending normal section on
+the embedded disk.
+
+We spell out the size control. The graph neighborhoods and
+their common surface are obtained by fixed subdivisions
+within the tetrahedra. At a vertex of degree \(d\), the ball
+has \(d\) incident disks. Join the disks on the boundary by
+an embedded tree, using paths of a spanning tree of the
+punctured vertex link and splitting high valences locally.
+Small regular neighborhoods of subtrees give nested or
+disjoint separating circles for the trivalent expansion.
+This uses polynomially many segments, since each branch of
+the tree needs at most \(O(d)\) parallel copies. The two
+systems on the common surface can be overlaid by subdividing
+at crossings, with at most a quadratic increase in the total
+segment count. The trivalent ball pieces, with marked faces
+and paired short arcs, use only finitely many local models.
+Choose fixed triangulated realizations of these models
+including the knot tubes and disk push-offs. To match the
+boundary triangulations, keep small rectangles about the
+marked arcs as products. Each remaining planar piece has
+a bounded number of holes. Cut it into a disk along short
+seams obtained from a spanning tree of the dual mesh.
+Thickening the tree and using parallel copies along its
+branches requires only a bounded number of passes per edge.
+Match the seams of the two ends of a collar, triangulate
+the sides compatibly, and cone the triangulated boundary
+of the resulting disk prism to one interior vertex. Its
+size is linear in the total size of the end meshes and
+their seams. Gluing the seam rectangles back gives the
+collar. Thus the exterior, meridian and framed longitude
+have polynomially many simplices.
+
+Take a fixed even integer \(N>8\) divisible by the orders
+of the target groups and fill along \(\mu+N\lambda\), using
+the indicated meridian and longitude. This also takes
+polynomial size. In product coordinates of the framed tube,
+the linear shear \((a,b)\mapsto(a,b+Na)\) on the boundary
+torus sends the meridian to this slope. Overlaying the two
+rectangular grids and subdividing face prisms as above
+implements the filling in polynomial time. The exterior
+is hyperbolic of finite volume. The meridian is exceptional
+since \(Y\) is reducible. The new slope has distance \(N\)
+from the meridian, hence gives a hyperbolic filling by
+Lackenby and Meyerhoff \cite[Theorem 1.2]{LM}.
+The filling is again an integral homology sphere. For each
+target, the relations \(\mu\lambda^N=1\) and \(\mu=1\)
+impose the same condition on homomorphisms of the exterior
+group. This gives the required natural bijection. The
+even-framing argument in Lemma~\ref{lem:standard} preserves
+membership in \(\mathscr B\).
+\end{proof}
+
+To complete Theorem~\ref{thm:complexity}, recall that the
+rank of the fundamental group of a closed hyperbolic
+three-manifold is at most a universal constant times its
+volume \cite[Theorem 1.5]{BGLS}, taking the Lie group
+\(\mathrm{PSL}_2(\CC)\) and fixing Haar normalization.
+Thus for a fixed finite group \(A\), all such manifolds
+of volume at most \(V_0\) have uniformly bounded \(h_A\).
+
+For part (1), choose a nonabelian finite simple \(A\)
+containing \(G\) as a proper subgroup, for example a sufficiently
+large alternating group. By \cite[Theorem 1.1]{KZ} there is
+a fixed integral homology sphere \(Y_0\) with a quotient
+\(A\) and no nontrivial homomorphism to \(G\). Indeed use
+their reduction on an instance of count one. Add a fixed
+number \(k\ge2\) of copies of \(Y_0\) by connected sum to
+each input produced by their reduction for \(G\). This leaves
+all homomorphisms to \(G\) unchanged, with their images
+and automorphism action. The sum is reducible, and its
+\(h_A\) is at least \(2^k\). Take \(k\) large enough for
+the volume bound and use Lemma~\ref{lem:effective} with
+both groups. This proves the parsimonious assertion.
+
+For part (2) add sufficiently many copies of the fixed
+\(Y_*\) surjecting onto \(G_0\) before applying
+Lemma~\ref{lem:effective}. This time \(h_G\) itself gives
+the volume bound. Divide the answer by the known fixed
+factor \(h_G(Y_*)^k\). For part (3) start the Vandermonde
+system at a sufficiently large \(k\ge2\), using \(Y_*\)
+surjecting onto \(G\). Its bases are positive, so shifting
+the starting index preserves invertibility. Apply the
+lemma to every query. The bijections preserve the quotient
+counts, and in both parts the constructed manifolds remain
+in \(\mathscr B\). This finishes the proof.
+
 \appendix
 \section{Exact rows for the order-fifteen matrix}\label{app:rows}
 
@@ -2818,6 +4680,19 @@ contractible fillings,
 and checked the calculations again. A separate reading with Astra
 also checked the topological hypotheses and the signature correction
 for projective actions.
+
+For this revision I asked for independent problems to be
+pursued in parallel and for the scope of the work to be
+adjusted in light of the results. Astra chose to study
+integral homology spheres and developed the torus-knot
+construction, the recovery and solvability arguments, and
+the simultaneous separation and field results.
+Astra also developed the finite group classification, the
+cabling argument and the complexity results. A separate
+review with Astra simplified the recovery of simple labels
+and the treatment of smooth fillings, supplied the braid
+power and direct product arguments, and helped develop and
+check the polynomial hyperbolic replacement.
 I thank Lai and Feng for making their unitary reconstruction
 available and Gannon, Schopieray and Yadav for the order-fifteen
 examples and the classification results used here.
@@ -2825,11 +4700,20 @@ examples and the classification results used here.
 \begin{thebibliography}{99}
 \setlength{\itemsep}{1bp}
 \raggedright
+\bibitem{AGL}
+P.~Aceto, M.~Golla and K.~Larson, Embedding \(3\)-manifolds
+in spin \(4\)-manifolds, \ax{1607.06388}.
+
 \bibitem{Adams}
 C.~C.~Adams,
 Volumes of \(N\)-cusped hyperbolic \(3\)-manifolds,
 \emph{J. London Math. Soc.} (2) \textbf{38} (1988), 555--565.
 \href{https://doi.org/10.1112/jlms/s2-38.3.555}{doi:10.1112/jlms/s2-38.3.555}.
+
+\bibitem{BGLS}
+M.~Belolipetsky, T.~Gelander, A.~Lubotzky and A.~Shalev,
+Counting arithmetic lattices and surfaces, \emph{Ann. of Math.}
+\textbf{172} (2010), 2197--2221.
 
 \bibitem{BK}
 B.~Bakalov and A.~Kirillov, Jr.,
@@ -2865,6 +4749,10 @@ A systematic search of knot and link invariants beyond modular data,
 M.~Del Zotto, A.~Gadde and P.~Putrov,
 From multipartite entanglement to TQFT, \ax{2602.16770}.
 
+\bibitem{DLN}
+C.~Dong, X.~Lin and S.-H.~Ng,
+Congruence property in conformal field theory, \ax{1201.6644}.
+
 \bibitem{DGNO}
 V.~Drinfeld, S.~Gelaki, D.~Nikshych and V.~Ostrik,
 On braided fusion categories I, \ax{0906.0620}.
@@ -2872,6 +4760,10 @@ On braided fusion categories I, \ax{0906.0620}.
 \bibitem{SC}
 C.~Edie-Michell, Simple current auto-equivalences of modular tensor
 categories, \ax{1902.09498}.
+
+\bibitem{Eis}
+M.~Eisermann, Knot colouring polynomials, \emph{Pacific J. Math.}
+\textbf{231} (2007), 305--336, \ax{0707.3895}.
 
 \bibitem{EM}
 H.~Ennes and C.~Maria,
@@ -2912,6 +4804,14 @@ J.~Fuchs, C.~Galindo, D.~Jaklitsch and C.~Schweigert,
 A manifestly Morita-invariant construction of Turaev--Viro invariants,
 \ax{2407.10018}.
 
+\bibitem{GNS}
+D.~Gabai, P.~Naylor and H.~Schwartz,
+Doubles of Gluck twists: a five-dimensional approach, \ax{2307.06388}.
+
+\bibitem{Gal}
+C.~Galindo, A complexity dichotomy for quantum invariants
+of \(3\)-manifolds, \ax{2605.06984}.
+
 \bibitem{GSY}
 T.~Gannon, A.~Schopieray and H.~Yadav,
 On Haagerup--Izumi fusion categories, \ax{2609.25185}.
@@ -2920,6 +4820,10 @@ On Haagerup--Izumi fusion categories, \ax{2609.25185}.
 S.~Garoufalidis, D.~Radchenko and C.~Wheeler,
 Real quadratic fields and finite quantum dilogarithms II:
 traces of quantum modular cocycles, \ax{2611.12257}.
+
+\bibitem{Gompf}
+R.~E.~Gompf, Group actions, corks and exotic smoothings of
+\(\mathbb R^4\), \ax{1705.06644}.
 
 \bibitem{GS}
 R.~E.~Gompf and A.~I.~Stipsicz,
@@ -2930,15 +4834,50 @@ Mathematics 20, American Mathematical Society, 1999.
 T.~Hagge and M.~Titsworth, Geometric invariants for fusion categories,
 \ax{1509.03275}.
 
+\bibitem{JF}
+T.~Johnson-Freyd, Schopieray's Galois-modular extension
+conjecture, \ax{2601.23192}.
+
 \bibitem{KM}
 E.~Kalfagianni and J.~M.~Melby, Constructions of \(q\)-hyperbolic
 knots, \ax{2304.00682}.
+
+\bibitem{Kaplan}
+S.~J.~Kaplan, Constructing framed \(4\)-manifolds with given
+almost framed boundaries, \emph{Trans. Amer. Math. Soc.}
+\textbf{254} (1979), 237--263.
+
+\bibitem{KZ}
+G.~Kuperberg and E.~Samperton, Computational complexity
+and \(3\)-manifolds and zombies, \emph{Geom. Topol.}
+\textbf{22} (2018), 3623--3670, \ax{1707.03811}.
+
+\bibitem{KS}
+G.~Kuperberg and E.~Samperton, Coloring invariants of knots
+and links are often intractable, \ax{1907.05981}.
+
+\bibitem{KL}
+V.~Kurlin and D.~Lines, Peripherally specified homomorphs
+of link groups, \emph{J. Knot Theory Ramifications}
+\textbf{16} (2007), 719--740.
+
+\bibitem{LM}
+M.~Lackenby and R.~Meyerhoff, The maximal number of exceptional
+Dehn surgeries, \ax{0808.1176}.
 
 \bibitem{LF}
 W.-X.~Lai and X.~Feng,
 \href{https://github.com/bryango/umtc-anyon-reconstruction/tree/5fc623d41bc3f2257c50a06a999eb1d9a3de3239}{Reconstructing a unitary modular tensor category from closed
 three-manifolds}, public Lean project, December 2026, revision
 \texttt{5fc623d4}.
+
+\bibitem{LKW}
+T.~Lan, L.~Kong and X.-G.~Wen, Modular extensions of unitary
+braided fusion categories and \(2+1\)D topological/SPT orders
+with symmetries, \ax{1602.05936}.
+
+\bibitem{Larson}
+K.~Larson, Surgery on tori in the \(4\)-sphere, \ax{1502.06834}.
 
 \bibitem{MM}
 H.~A.~Masur and Y.~N.~Minsky,
@@ -2955,6 +4894,10 @@ R.~Myers, Excellent \(1\)-manifolds in compact \(3\)-manifolds,
 \emph{Topology Appl.} \textbf{49} (1993), 115--127.
 \href{https://doi.org/10.1016/0166-8641(93)90038-F}{doi:10.1016/0166-8641(93)90038-F}.
 
+\bibitem{Natale}
+S.~Natale, The core of a weakly group-theoretical braided
+fusion category, \ax{1704.03523}.
+
 \bibitem{Finite}
 Z.~Nie,
 \href{https://github.com/GhoulRabbit/modular-categories-finite-link-invariants/tree/9ef6fe2a00e522656a64003be0b50c1564833e6d}{No finite set of links classifies modular categories},
@@ -2967,6 +4910,26 @@ D.~Osin, Acylindrically hyperbolic groups, \ax{1304.1246}.
 S.~Palcoux,
 \href{https://mathoverflow.net/questions/412349/non-cyclotomic-modular-fusion-categories}{Non-cyclotomic modular fusion categories},
 MathOverflow, Question 412349, 23 December 2021.
+
+\bibitem{PSYZ}
+J.~Plavnik, A.~Schopieray, Z.~Yu and Q.~Zhang, Modular tensor
+categories, subcategories, and Galois orbits, \ax{2111.05228}.
+
+\bibitem{SWH}
+E.~Samperton and A.~Wei{\ss}, Obstruction theory and the complexity
+of counting group homomorphisms, \ax{2602.02885}.
+
+\bibitem{SW}
+W.~Sawin and M.~M.~Wood, Finite quotients of \(3\)-manifold
+groups, \ax{2203.01140}.
+
+\bibitem{Sch}
+A.~Schopieray, The Galois actions on braided fusion categories,
+\ax{2611.05677}.
+
+\bibitem{Serre}
+J.-P.~Serre, \emph{A Course in Arithmetic}, Graduate Texts in
+Mathematics 7, Springer, 1973.
 
 \bibitem{Thurston}
 W.~P.~Thurston, \emph{The Geometry and Topology of
